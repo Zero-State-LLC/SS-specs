@@ -2,11 +2,11 @@
 
 Status: BASELINE  
 Feature: SS-001  
-Visual version: `visual-civic-seam-001`
+Visual version: `visual-civic-seam-002`
 
 ## 1. Visual thesis
 
-Surveillance Survivor uses readable 2.5D top-down pixel art with a dark urban base and high-salience systemic signals. The image must communicate:
+Surveillance Survivor uses painterly-inked elevated 2.5D urban art (`D-124`, superseding `D-016` pixel art) with weathered Civic Seam materials and high-salience systemic signals. The image must communicate:
 
 1. player location;
 2. immediate collision and escape space;
@@ -58,19 +58,15 @@ The palette is role-based, not merely aesthetic.
 
 Color MUST NOT be the only state carrier. Critical adjacent UI contrast MUST target at least 3:1; normal text MUST target at least 4.5:1.
 
-### Vendor mine (D-121)
+### Vendor mine (D-122, superseding D-121)
 
-The Victorian Vendor's `receiptMine` is a procedural circle at the radius in `enemies-and-encounters.md`. It is not a catalog sprite and it adds no asset id.
+The Victorian Vendor's `receiptMine` is a procedural ground ring at the `42`-world-unit radius in `enemies-and-encounters.md`. It is not a catalog sprite and adds no asset id.
 
-The circle is a continuous ring. The fill is clear. Both states use one light neutral stroke, white 0.92 at alpha 0.95, so the ring reads on the asphalt family at native scale, at half scale, and in grayscale. Colour is not the carrier.
-
-Line weight carries the state, at the telegraph outline's weights: 2 while the mine is arming, 4 once it is armed. The patrol cone owns the dash, so this ring is not dashed. The path is the authoritative radius. The stroke is centered on that path. It does not change the radius, the 30-tick arm, the 240-tick life, the 12 damage, the cap of two, or which mine retires.
-
-No caption is added. An armed mine is not the lethal-warning card.
+All strokes lie strictly inside the authoritative `42`-unit radius (`40–42` `2`-unit dark outer keyline `#14181D` at `0.92` alpha; `38–40` `2`-unit hostile `#EF4B47` stroke with a 30-tick sweeping progress arc while arming; `36–40` `4`-unit closed `#EF4B47` stroke plus low-alpha `#EF4B47` interior wash once armed; static closed ring under Reduced Motion). Never neutral white. Contrast reaches ≥ 3:1 against asphalt (`#343D43`) and stucco/limestone (`#A79C8B`/`#BDB39F`) in colour, grayscale, and colour-vision simulation, and separates from HUD Hunted chevrons by world-space circle geometry, dark keyline, and sweeping arming arc. It does not change the radius, the 30-tick arm, the 240-tick life, the 12 damage, the cap of two, or which mine retires. No caption is added.
 
 ## 3a. Environment asset reachability
 
-`presentation-assets-003` carries `environmentAssetIds` alongside
+`presentation-assets-004` carries `environmentAssetIds` alongside
 `requiredAssetIds`, `audioEventIds`, and `musicAssetIds`. Environment art is
 runtime-reachable on the same footing as interface art, and the runtime bundle
 filter admits it by the same rule.
@@ -80,15 +76,15 @@ only bundles assets an ID names, so admitted environment work would be excluded
 however correctly it was produced. This is the same gap `musicAssetIds` closed
 for music, found the same way — art existed and nothing could load it.
 
-The array names 46 IDs:
+The array names 40 IDs:
 
 | Group | Count | Derivation |
 |---|---:|---|
-| Ground tiles | 6 | one per authored surface |
+| Ground tiles | 7 | six zone surfaces plus `env_ground_exterior_skirt` (`D-125`) |
 | Solids | 14 | **one per `permanentSolids` entry in `civic-seam-arena-004`**, named for it |
-| Camera housings | 7 | five logical families in the `camera-placement-001` enum plus Captain idle/active |
-| Street props | 13 | the P0 infrastructure kit in `civic-seam-001` §5 plus rail strip |
-| Motif sheets | 4 | phoenix, repair, counter-signal, broadcast glyph |
+| Camera housings | 2 | Captain emitter idle/active (`D-078`; standard Cameras use complete-device `actor_camera_*` clips) |
+| Street props | 13 | the P0 infrastructure kit in `civic-seam-001` §5 plus flush streetcar rail strip |
+| Motif sheets | 2 | phoenix floor inlay (`Z-07`) and distant broadcast glyph (`TitleSurface`) |
 | Fog layers | 2 | low and high |
 
 The solid IDs are derived from the arena manifest rather than authored
@@ -106,11 +102,10 @@ partial art is a legibility hazard, not a partial improvement.
 - Authoring grid: 64 logical world units.
 - One traversal cell: 64 × 64 units.
 - Canonical actor footprint: 28–36 units in diameter.
-- Canonical visual sprite box: 64 × 64 pixels for Player and standard enemies.
-- Improper Search Daemon visual box: 80 × 80 pixels. Algorithmic Moderate visual box: 96 × 96 pixels.
-- Camera pole box: 64 × 96 pixels.
-- Large environment modules: multiples of 64 pixels.
-- Texture filtering: nearest-neighbor for pixel assets.
+- Logical world sprite boxes (`visual-language-002`): `64 × 64` units for Player and standard enemies (`256 × 256` px Retina delivery); `80 × 80` units for Improper Search Daemon (`320 × 320` px Retina delivery); `96 × 96` units for Algorithmic Moderate (`384 × 384` px Retina delivery); `64 × 96` units for Camera pole (`256 × 384` px Retina delivery).
+- Ground tiles: `256 × 256` px seamless weathered surfaces mapped to `128 × 128` logical units; 2.5D solid sprites follow `arena-presentation-001.json` `deliveryDimensions` and `footprintCenterAnchorNormalized`.
+- Texture filtering: `.linear` with mipmaps (`linearWithMipmaps`, `D-124`, superseding `D-016` nearest-neighbor pixel filtering).
+- Separation and occlusion (`BP-009`, `BP-010`, `D-124`): inked dark outer linework plus projected 4-notch warm-ivory Player ground ring and projected dashed hostile enemy ground ring (no runtime `OutlineTextures` GPU readback); `0.35`-alpha fade on occluding buildings with crisp wall-base plinths; paired dark/light Camera field borders.
 - Camera and collision MUST never infer geometry from opaque sprite bounds.
 
 Sprites may exceed their collision footprint for hats, coats, weapons, or antennas. The ground-contact point MUST remain stable across every animation frame.
@@ -137,8 +132,8 @@ Each standard enemy requires idle, move, attack/commit, hurt, and defeat present
 | Asset group (each standard enemy) | Minimum |
 |---|---:|
 | Idle | 4 frames × 4 directions |
-| Move (not the Autonomous Informant, whose pursuit clip is its locomotion) | 16 distinct frames × 4 directions (D-104 production target) |
-| Attack anticipate / commit | delivered (`clip-metadata-001`) |
+| Move (not the Autonomous Informant, whose looping pursuit clip is its locomotion) | 8–12 distinct frames × 4 directions (`D-126` / `clip-metadata-002`; Player retains 16 frames × 4 directions + `0.375s` `player_settle`) |
+| Attack anticipate / commit | delivered (`clip-metadata-002`) |
 | Hurt | 3 frames × 4 directions |
 | Defeat | 6 frames × 4 directions |
 | Recover (Cable-Car Correlator only) | 3 frames × 4 directions, 45 ticks |
@@ -245,16 +240,16 @@ No gameplay VFX may use uncontrolled full-screen white flashes. Particle emitter
 
 ## 10. Texture and atlas contract
 
-Atlas groups follow simultaneous use rather than directory convenience:
+Atlas groups follow simultaneous use rather than directory convenience (`visual-language-002` Xcode `.spriteatlas` bundles):
 
-- `player.atlas`
-- `enemies_standard.atlas`
-- `captain.atlas`
-- `sf_environment_core.atlas`
-- `sf_environment_props.atlas`
-- `surveillance_ui.atlas`
-- `combat_vfx.atlas`
-- `hud.atlas`
+- `player.spriteatlas`
+- `enemies_standard.spriteatlas`
+- `captain.spriteatlas`
+- `sf_environment_core.spriteatlas`
+- `sf_environment_props.spriteatlas`
+- `surveillance_ui.spriteatlas`
+- `combat_vfx.spriteatlas`
+- `hud.spriteatlas`
 
 Rules:
 
@@ -405,4 +400,4 @@ For release one, the five logical seeded housing-family values share a single vi
 
 ## Runtime presentation identity
 
-The required HUD, control, telegraph, objective, and audio IDs are enumerated by `contracts/presentation-assets-003.json`. Shipped asset records must resolve every required ID exactly once. Missing, duplicate, unreachable, or undeclared runtime-facing IDs fail asset validation before release.
+The required HUD, control, telegraph, objective, environment, and audio IDs are enumerated by `contracts/presentation-assets-004.json`. Shipped asset records must resolve every required ID exactly once. Missing, duplicate, unreachable, or undeclared runtime-facing IDs fail asset validation before release.

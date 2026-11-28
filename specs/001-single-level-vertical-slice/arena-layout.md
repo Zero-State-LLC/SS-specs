@@ -90,7 +90,7 @@ Z-06 contains three fixed emitter anchors. Temporary Order chooses them cyclical
 - `env_camera_captain_idle` normally;
 - `env_camera_captain_active` at the one emitter whose Temporary Order field is live, so the player can see which emitter owns the field.
 
-It is never drawn with a standard Camera housing or a standard Camera integrity clip. It cannot be targeted or destroyed, so it has no damage states, and a standard housing's damage states would invite the player to shoot it. It is its own all-or-nothing group, separate from the five standard housings, so an undelivered Captain Camera never hides a standard housing. Until both images are delivered, the emitters show no housing and the field is drawn as before.
+Both Captain emitter sprites use the unified `(32, 88)` logical mount anchor (`(0.5, 1/12)` normalized bottom-origin in `arena-presentation-001.json`, `D-125`) matching standard `64×96` Camera poles. It is never drawn with a standard Camera housing or a standard Camera integrity clip. It cannot be targeted or destroyed, so it has no damage states, and a standard housing's damage states would invite the player to shoot it. It is its own all-or-nothing group, separate from the five standard housings, so an undelivered Captain Camera never hides a standard housing. Until both images are delivered, the emitters show no housing and the field is drawn as before.
 
 ## Extraction
 
@@ -108,8 +108,8 @@ Phoenix Steps Extraction is the rectangle centered at (2048,192) with half-size 
 ## Camera and viewport framing
 
 - Logical reference viewport: 844 × 390 points in landscape.
-- World camera baseline visible size: 704 × 326 world units (D-094; was 896 × 414).
-- Rule view box: 896 × 414 world units, centred like the camera. It is used by spawn fairness ("outside the current viewport") and by the T1 "Camera in view" tutorial trigger. It is deliberately unchanged by D-094: the visible view always lies inside it, so spawns stay off screen and no rule moves.
+- World camera baseline visible size: 704 × 326 world units at 19.5:9 aspect; under `.resizeFill` (`D-125`, `arena-presentation-001.json`), `cameraNode` scales so the horizontal viewport frames `704` world units edge-to-edge while vertical world height adapts cleanly to the device aspect ratio and a `512`-unit non-navigable exterior Civic Seam street skirt prevents void outside `0..2304 × 0..1536`.
+- Rule view box: 896 × 414 world units, centred like the camera. It is used by spawn fairness ("outside the current viewport") and by the T1 "Camera in view" tutorial trigger. It is deliberately unchanged by D-094 and D-125: the visible view always lies inside it, so spawns stay off screen and no rule moves.
 - Follow dead zone: 76 × 50 world units.
 - Maximum look-ahead: 76 units along movement heading.
 - Look-ahead smoothing is presentation-only.

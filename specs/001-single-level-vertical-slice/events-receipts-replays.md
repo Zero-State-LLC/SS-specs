@@ -54,6 +54,7 @@ Every authoritative event contains:
 | 260 | `runSucceeded` |
 | 270 | `runFailed` |
 | 280 | `diagnosticFailure` |
+| 290 | `enemyAlerted` |
 
 Ordinals are append-only within schema version. Renumbering or changing payload meaning requires a schema-version change.
 

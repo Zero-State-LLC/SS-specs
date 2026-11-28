@@ -22338,7 +22338,8 @@
         "colorSpace": null,
         "alpha": null,
         "ownerContract": "audio-haptics-001",
-        "notes": "LC-010 bounded ADAPT. Same gameplay meaning as camera_hit_02.  Delivered as AAC; sha256 is the digest of the PCM source at the frozen commit. Priority, coalescence, and captions remain with AudioProjector."
+        "notes": "LC-010 bounded ADAPT. Same gameplay meaning as camera_hit_02.  Delivered as AAC; sha256 is the digest of the PCM source at the frozen commit. Priority, coalescence, and captions remain with AudioProjector.",
+        "gainDb": -3.5
       }
     },
     {
@@ -22418,7 +22419,8 @@
         "colorSpace": null,
         "alpha": null,
         "ownerContract": "audio-haptics-001",
-        "notes": "LC-010 bounded ADAPT. Same gameplay meaning as exposure_state_up.  Delivered as AAC; sha256 is the digest of the PCM source at the frozen commit. Priority, coalescence, and captions remain with AudioProjector."
+        "notes": "LC-010 bounded ADAPT. Same gameplay meaning as exposure_state_up.  Delivered as AAC; sha256 is the digest of the PCM source at the frozen commit. Priority, coalescence, and captions remain with AudioProjector.",
+        "gainDb": -4.0
       }
     },
     {
@@ -23499,17 +23501,17 @@
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_camera_municipal_dome",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_camera_municipal_dome.png",
-        "runtimePath": "env_camera_municipal_dome@1x.png",
+        "runtimePath": null,
         "sha256": "98145d19642da2f03f1aa8bf0dfece0260b199a37e37584c495b0542684c1719",
         "dimensions": {
           "width": 64,
@@ -23517,22 +23519,22 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_camera_municipal_dome retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_camera_storefront",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_camera_storefront.png",
-        "runtimePath": "env_camera_storefront@1x.png",
+        "runtimePath": null,
         "sha256": "f76c5e1bb53ef8d8898df6ae028a3f88350fcff1b347aecd0889696d0666bcc1",
         "dimensions": {
           "width": 64,
@@ -23540,22 +23542,22 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_camera_storefront retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_camera_traffic_reader",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_camera_traffic_reader.png",
-        "runtimePath": "env_camera_traffic_reader@1x.png",
+        "runtimePath": null,
         "sha256": "eed3177293c813f44045723955c6c7ff7e226f46355abb2ccee290f5236aebed",
         "dimensions": {
           "width": 64,
@@ -23563,22 +23565,22 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_camera_traffic_reader retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_camera_ornamental_civic",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_camera_ornamental_civic.png",
-        "runtimePath": "env_camera_ornamental_civic@1x.png",
+        "runtimePath": null,
         "sha256": "025727dd9ef318a6e4cbb4a4cda3f707eb6d064265bcbea04983e5a7165409b8",
         "dimensions": {
           "width": 64,
@@ -23586,22 +23588,22 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_camera_ornamental_civic retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_camera_temporary_mast",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_camera_temporary_mast.png",
-        "runtimePath": "env_camera_temporary_mast@1x.png",
+        "runtimePath": null,
         "sha256": "b9e3d159ab8ba08640f6e88b6d3d4451a0ba980c295925de1f8eee8f1c095b58",
         "dimensions": {
           "width": 64,
@@ -23609,8 +23611,8 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_camera_temporary_mast retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
@@ -23729,17 +23731,17 @@
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_motif_repair",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_motif_repair.png",
-        "runtimePath": "env_motif_repair@1x.png",
+        "runtimePath": null,
         "sha256": "3ea59425896705822aaab310234e462ae9d228174fbd3ef54988fd0f472489f1",
         "dimensions": {
           "width": 1024,
@@ -23747,22 +23749,22 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_motif_repair retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
-      "admissionDecision": "originalAccepted",
+      "admissionDecision": "excluded",
       "record": {
         "schemaVersion": "asset-record-001",
         "assetId": "env_motif_counter_signal",
         "kind": "sprite",
-        "productionStatus": "accepted",
-        "runtimeRequired": true,
+        "productionStatus": "rejected",
+        "runtimeRequired": false,
         "provenance": "projectOriginal",
         "license": "Original production for Surveillance Survivor, owner account",
         "source": "original://Surveillance-Survivor-Art/env_motif_counter_signal.png",
-        "runtimePath": "env_motif_counter_signal@1x.png",
+        "runtimePath": null,
         "sha256": "dd0756a98a26f5ca654354b6efca982e9a9f6eb75789c5b7b500c02aecf40052",
         "dimensions": {
           "width": 1024,
@@ -23770,8 +23772,8 @@
         },
         "colorSpace": "sRGB",
         "alpha": "straight",
-        "ownerContract": "presentation-assets-003",
-        "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 Stage-1 reachability cleanup: env_motif_counter_signal retired from presentation-assets-004 (standard Cameras use complete-device actor_camera_* clips; frontal wall motifs are baked onto 2.5D solid facades rather than placed on ground)."
       }
     },
     {
@@ -33731,6 +33733,3953 @@
         "alpha": "straight",
         "ownerContract": "presentation-assets-003",
         "notes": "Original environment art. Solid sizes are verified against civic-seam-arena-001 rather than resampled: art that does not match its collision box is refused, because stretching a building to fit is how a player is blocked by something that looks passable."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_09",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_10",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_11",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_12",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_13",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_14",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_15",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_n_16",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_09",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_10",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_11",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_12",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_13",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_14",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_15",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_e_16",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_09",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_10",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_11",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_12",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_13",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_14",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_15",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_s_16",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_09",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_10",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_11",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_12",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_13",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_14",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_15",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_move_w_16",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_n_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_n_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_n_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_n_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_e_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_e_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_e_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_e_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_s_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_s_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_s_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_s_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_w_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_w_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_w_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_settle_w_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_settle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_defeat_n_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_defeat."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_defeat_e_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_defeat."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_defeat_s_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_defeat."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_player_defeat_w_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for player_defeat."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_fogAnalyticsCloud_move_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for fogAnalyticsCloud_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_cableCarCorrelator_move_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for cableCarCorrelator_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_sutroSignalWitch_move_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for sutroSignalWitch_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_n_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_n_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_n_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_e_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_e_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_e_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_s_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_s_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_s_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_w_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_w_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_w_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_autonomousInformant_pursuit_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for autonomousInformant_anticipate."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_victorianVendor_move_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for victorianVendor_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_improperSearchDaemon_pursuit_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 320,
+          "height": 320
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for improperSearchDaemon_pursuit."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_n_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_n_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_n_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_n_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_e_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_e_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_e_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_e_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_s_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_s_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_s_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_s_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_w_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_w_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_w_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_idle_w_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_idle."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_n_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_e_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_s_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_01",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_02",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_03",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_04",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_05",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_06",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_07",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "actor_algorithmicModerate_move_w_08",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 384,
+          "height": 384
+        },
+        "colorSpace": "sRGB",
+        "alpha": "straight",
+        "ownerContract": "clip-metadata-002",
+        "notes": "D-124/D-126 Stage-1 controlled-source 2.5D frame for algorithmicModerate_move."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "env_ground_exterior_skirt",
+        "kind": "sprite",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": {
+          "width": 256,
+          "height": 256
+        },
+        "colorSpace": "sRGB",
+        "alpha": "opaque",
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-125 non-navigable Civic Seam exterior street skirt tile outside 2304x1536 arena bounds."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "player_lethal_warning",
+        "kind": "audio",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": null,
+        "colorSpace": null,
+        "alpha": null,
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-119/D-126 priority-1 civic proximity warning cue on rising edge of LETHAL THREAT."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "music_terminal_victory",
+        "kind": "music",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": null,
+        "colorSpace": null,
+        "alpha": null,
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 distinct terminal bed for successful Phoenix Steps extraction."
+      }
+    },
+    {
+      "admissionDecision": "plannedOriginal",
+      "record": {
+        "schemaVersion": "asset-record-001",
+        "assetId": "music_terminal_defeat",
+        "kind": "music",
+        "productionStatus": "planned",
+        "runtimeRequired": true,
+        "provenance": "projectOriginal",
+        "license": null,
+        "source": null,
+        "runtimePath": null,
+        "sha256": null,
+        "dimensions": null,
+        "colorSpace": null,
+        "alpha": null,
+        "ownerContract": "presentation-assets-004",
+        "notes": "D-126 distinct terminal bed for player detention / invalidation."
       }
     }
   ]

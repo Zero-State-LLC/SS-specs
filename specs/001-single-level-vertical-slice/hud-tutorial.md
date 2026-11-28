@@ -5,11 +5,11 @@ Contract version: `hud-tutorial-001`
 
 ## Reference canvas and adaptation
 
-HUD authoring uses an 844 × 390-point landscape reference canvas after safe-area insets. Runtime scales uniformly by:
+HUD authoring uses an 844 × 390-point landscape reference canvas after safe-area insets over the full-bleed `.resizeFill` gameplay viewport (`D-125`). Runtime scales uniformly by:
 
 `scale = min(safeWidth / 844, safeHeight / 390)`
 
-The scaled canvas is centered inside the safe rectangle. HUD scale setting multiplies non-control HUD by 1.0, 1.15, or 1.30; controls remain at least their baseline size. No gameplay state depends on points, scale, safe area, or handedness.
+The scaled canvas is centered inside the safe rectangle so Dynamic Island and home-indicator regions never clip HUD bars, labels, or touch targets while the 2.5D world fills the physical screen edge-to-edge. HUD scale setting multiplies non-control HUD by 1.0, 1.15, or 1.30; controls remain at least their baseline size. No gameplay state depends on points, scale, safe area, or handedness.
 
 ## Default right-handed layout
 
@@ -48,7 +48,7 @@ Left-handed mode reflects movement stick and Dodge across x=422. Pause and infor
 | First movement | `MOVE` |
 | First visible field | `CAMERA FIELDS RAISE EXPOSURE` |
 | First contact | `BREAK LINE OF SIGHT TO RECOVER` |
-| First damageable Camera | `MOVE TOWARD A CAMERA TO SHOOT IT • DESTRUCTION ADDS EXPOSURE` |
+| First damageable Camera | `MOVE TOWARD A CAMERA TO SHOOT IT • 3 HITS • DESTRUCTION ADDS EXPOSURE` |
 | Wave with heat reinforcements | `REINFORCEMENTS +<n> • <STATE>`, e.g. `REINFORCEMENTS +2 • HUNTED` |
 | First unaware enemy on screen | `UNSEEN ENEMIES HOLD • STRIKE FIRST FOR TRIPLE DAMAGE` |
 | First patrol cone on screen (D-098) | `PATROL • STAY OUT OF THE CONES • WALK PAST OR STRIKE` |
@@ -84,7 +84,7 @@ These do not trip it. Temporary Order and the Fog Analytics Cloud pulse add Expo
 
 **Card.** While the warning is on, the safety card is `LETHAL THREAT`. It outranks Lockdown and both Extraction lines. It replaces the tutorial card and does not change tutorial progress. Hiding tutorials does not hide it. The 300-tick card cap does not retire it.
 
-**Carriers.** The haptic is `warning`, on the rising edge, and it may fire again only after the warning has been off for 60 ticks. The cue id `player_lethal_warning` is priority 1 in `audio-haptics.md`. It stays out of `audioEventIds` until a playable master is admitted, and until then the runtime does not emit the cue. No admitted file is that master (`audio-haptics.md`, `legacy-admission.md`). The caption and the haptic are the carriers. Reduced Motion keeps the caption. The hunted-state chevrons in `visual-assets.md` stay that state's carrier; this warning adds no second chevron.
+**Carriers.** The haptic is `warning`, on the rising edge, and it may fire again only after the warning has been off for 60 ticks. The cue id `player_lethal_warning` is priority 1 in `audio-haptics.md` and is registered in `presentation-assets-004` `audioEventIds` (`D-126`) so an admitted original master plays on the rising edge alongside the `warning` haptic and `LETHAL THREAT` card (falling back silently when unbacked). Reduced Motion keeps the caption. The hunted-state chevrons in `visual-assets.md` stay that state's carrier; this warning adds no second chevron.
 
 ## Tutorial state machine
 
