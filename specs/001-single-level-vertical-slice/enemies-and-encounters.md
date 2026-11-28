@@ -197,7 +197,7 @@ An aware standard enemy that steers toward the Player steers toward its **approa
    - then the earlier corner in the order above.
 4. **The Player's position again**, when no corner remains. This is the behaviour before D-114.
 
-The point is recomputed every tick from the current position, so an enemy works round a box corner by corner. There is no path search. Unaware enemies, patrol movement and the Improper Search Daemon are unchanged. The Captain uses its own path search (D-118, bosses.md § Captain path search). So are the Vendor's mine, which needs no line, and the Fog Cloud's pulse, which already needs one.
+The point is recomputed every tick from the current position, so an enemy works round a box corner by corner. There is no path search. Unaware enemies and patrol movement are unchanged. Both the Improper Search Daemon (`PURSUIT`, `D-127`) and the Captain (`D-118`) use the body-clear corner Dijkstra search (`bosses.md` § Captain path search). So are the Vendor's mine, which needs no line, and the Fog Cloud's pulse, which already needs one.
 
 **Clear line for attacks:**
 - A Correlator begins a charge telegraph only with a clear line.
@@ -289,6 +289,10 @@ The Player is told. The wave's HUD caption names the count and its cause
 - Camera state and Exposure persist between encounters.
 - Mob completion events occur exactly once: `MobEncounterCompleted(id,tick)`.
 - The Improper Search Daemon cannot activate before M-A, M-B, and M-C are complete.
+
+## Blackout-gated Extraction pursuit (`D-127`)
+
+While `extraction.armed == true` and the Player stands inside Phoenix Steps (`Z-07`) with `networkBlackout == false` (`< 8/8` Cameras destroyed), each tick on which `extraction.remaining` reaches `299, 239, 179,` or `119` spawns at most one aware `autonomousInformant` (`encounterId: "extraction"`) from `extractionPressureSockets` (`xp-01..04`) using `SpawnFairness`, capped at `4` total Extraction pursuit spawns across the run so leaving and re-entering never farms additional enemies. When `networkBlackout == true` (`8/8` Cameras destroyed), Extraction spawns zero pursuers.
 
 ## Golden vectors
 

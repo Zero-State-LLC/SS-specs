@@ -1,9 +1,9 @@
 # Civic Seam Arena Layout
 
 Status: CANONICAL  
-Contract version: `civic-seam-arena-004`
+Contract version: `civic-seam-arena-005`
 
-The machine-readable source of truth is `contracts/civic-seam-arena-004.json`. This document defines interpretation and validation.
+The machine-readable source of truth is `contracts/civic-seam-arena-005.json`. This document defines interpretation and validation.
 
 ## Coordinate system
 
@@ -39,14 +39,14 @@ The route visits zones in numeric order. Five encounter gates are non-solid unti
 - `gate-ma-forward` closes M-A’s east exit;
 - `gate-mb-forward` closes M-B’s southeast exit;
 - `gate-mc-forward` closes the Authority Court approach;
-- `gate-elite-forward` remains closed until the Daemon is defeated;
+- `gate-elite-forward` remains closed until the Daemon is defeated, and re-closes behind the Player on `bossActivated` once the Player's circle clears `x > gate.maxX + player.radius` into `Z-06` (`D-127`);
 - `gate-boss-extraction` remains closed until the Algorithmic Moderate is defeated.
 
 Encounter gates use authored rectangles but cannot overlap Player or enemy spawn sockets. Gate changes occur only in simulation phase 15 or 16. Closing a gate while the Player intersects its rectangle is delayed until the rectangle is clear.
 
 ## Collision
 
-Arena bounds and 14 permanent axis-aligned rectangles define solid geometry. Decorative geometry never adds collision. Every solid has a stable ID; simulation tests them in ascending UTF-8 ID order.
+Arena bounds and 14 permanent axis-aligned rectangles define solid geometry. Decorative geometry (`env_prop_parklet`, `env_prop_bus_shelter`, etc.) is evaluated against the 128-unit critical traversal floor and 18-socket Camera sight/target invariants and intentionally kept presentation-only (`D-127`) so no consecutive-zone corridor or Camera socket is obstructed. Every solid has a stable ID; simulation tests them in ascending UTF-8 ID order.
 
 Minimum navigable widths:
 

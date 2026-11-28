@@ -34,8 +34,8 @@ class SpecConsistencyTests(unittest.TestCase):
         validator = Draft202012Validator(schema)
         receipt = {
             "schemaVersion": "run-receipt-002",
-            "identity": {"rulesetVersion": "ss-rules-014", "contentVersion": "civic-seam-content-009",
-                         "arenaVersion": "civic-seam-arena-004", "replaySchemaVersion": "runtime-kernel-001"},
+            "identity": {"rulesetVersion": "ss-rules-015", "contentVersion": "civic-seam-content-010",
+                         "arenaVersion": "civic-seam-arena-005", "replaySchemaVersion": "runtime-kernel-001"},
             "seed": 1, "outcome": "failure", "elapsedTicks": 1, "finalDigest": "a" * 64,
             "player": {"finalIntegrity": 0, "damageTaken": 100, "integrityRestored": 0},
             "exposure": {"final": 0, "peak": 0, "finalState": "hidden", "lockdownEntered": False},
@@ -178,9 +178,9 @@ class SpecConsistencyTests(unittest.TestCase):
     def test_stage1_25d_contracts_and_canonical_shell(self):
         versions = json.loads((ROOT / "contracts/versions.json").read_text())
         cc = versions["componentContracts"]
-        self.assertEqual(versions["rulesetVersion"], "ss-rules-014")
-        self.assertEqual(versions["contentVersion"], "civic-seam-content-009")
-        self.assertEqual(versions["arenaVersion"], "civic-seam-arena-004")
+        self.assertEqual(versions["rulesetVersion"], "ss-rules-015")
+        self.assertEqual(versions["contentVersion"], "civic-seam-content-010")
+        self.assertEqual(versions["arenaVersion"], "civic-seam-arena-005")
         self.assertEqual(cc["visualLanguage"], "visual-language-002")
         self.assertEqual(cc["clipMetadata"], "clip-metadata-002")
         self.assertEqual(cc["presentationAssets"], "presentation-assets-004")

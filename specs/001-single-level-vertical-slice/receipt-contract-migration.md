@@ -8,7 +8,7 @@ Decision: D-123. Intent: [accepted receipt reconciliation](../../intent/2026-11-
 
 New terminal diagnostic writes MUST declare `run-receipt-002` and conform to [the strict v2 schema](../../contracts/run-receipt-002.schema.json). Success, failure and invalid outcomes are covered when state can be serialized. A missing selection is `upgrade: null`; a selection is exactly `{ "id": "signalJammer", "contractVersion": "upgrades-003" }`, with `ricochetPulse` and `ghostStep` the other permitted IDs. A string selection is not v2.
 
-The gameplay identity remains exactly `ss-rules-014`, `civic-seam-content-009`, `civic-seam-arena-004`, `runtime-kernel-001`. No replay, digest, gameplay ordering, Camera behavior, upgrade effect or Extraction predicate changes. Network Blackout remains optional and does not gate Extraction. FR-027, FR-045, Camera destruction §16, encounter objectives §6 and upgrade Selection all bind this shape.
+The gameplay identity remains exactly `ss-rules-015`, `civic-seam-content-010`, `civic-seam-arena-005`, `runtime-kernel-001`. No replay, digest, gameplay ordering, Camera behavior, upgrade effect or Extraction predicate changes. Network Blackout remains optional and does not gate Extraction. FR-027, FR-045, Camera destruction §16, encounter objectives §6 and upgrade Selection all bind this shape.
 
 ## Complete serialized shape
 

@@ -17,7 +17,7 @@ The elite activates in Z-05 after M-C cleanup.
 
 State sequence repeats until defeated:
 
-1. `PURSUIT` for 120 ticks.
+1. `PURSUIT` for 120 ticks, steering along the shortest body-clear corner Dijkstra path around live solids (`CaptainPath`, `radius = 26`, `D-127`) when a solid blocks the direct body-clear leg to the Player.
 2. `QUERY_TELEGRAPH` for 45 ticks: display three 56-unit circles at Player position and ±96 units perpendicular to facing.
 3. `QUERY_RESOLVE`: each circle still containing the Player deals 14 damage; circles do not overlap.
 4. `REDACTION_DASH_TELEGRAPH` for 36 ticks: show one 72-unit-wide lane to the sampled Player position.
@@ -73,7 +73,9 @@ Orbit modifies normalized pursuit by adding the perpendicular direction × orbit
    - The Captain steers for the first node on the path, with no orbit.
 5. **No path.** If no path exists, it pursues the Player directly.
 
-The search runs every tick from the current position. The corner graph depends only on the radius, the arena bounds and the live solids, so a runtime may memoise it. Telegraphs, attacks, phases, speed and damage are unchanged. There is no leash: the Captain may follow the Player out of the Court. Standard enemies keep § Corner pursuit (D-114), and the Daemon is unchanged.
+The search runs every tick from the current position. The corner graph depends only on the radius, the arena bounds and the live solids, so a runtime may memoise it. Telegraphs, attacks, phases, speed and damage are unchanged. Standard enemies keep § Corner pursuit (D-114), and the Improper Search Daemon (`radius = 26`) shares this body-clear corner Dijkstra search during `PURSUIT` (`D-127`).
+
+**Authority Court rear lock-in (`D-127`).** On `bossActivated`, both `gate-mc-forward` and `gate-elite-forward` close behind the Player (delaying closure of `gate-elite-forward` until the Player's circle clears `x > gate.maxX + player.radius` inside Authority Court `Z-06`), sealing the Court so the Captain fight stays contained within `Z-06`.
 
 ### Attack vocabulary
 
@@ -193,7 +195,7 @@ Boss defeat retires all boss projectiles and Captain Camera fields immediately. 
 | BO-010 | Lockdown holds in the Court and the Captain has 90 cooldown ticks left | the cooldown elapses in 45 ticks and the next telegraph starts on the tick after (46th), not the 91st |
 | BO-011 | Lockdown entered in the Court during a telegraph | telegraph length unchanged; only later cooldowns count down by 2 |
 | BO-012 | Court released and Exposure never reaches 1000 | cooldowns count down by 1, as before (120 cooldown ticks, telegraph on the 121st) |
-| BO-010 | zero Cameras destroyed | boss remains defeatable and Extraction can arm |
+| BO-013 | zero Cameras destroyed | boss remains defeatable and Extraction can arm |
 | BO-025 | the Captain at (1278, 1284) east of a lone 192 × 320 block centred (1152, 1248), the Player held at (980, 1300) west of it | comes within 90 units within 900 ticks (before D-116 it stopped at the face) |
 | BO-026 | in the arena, the Captain at (1278, 1284) / (1336, 828) / (2156, 427), the Player held at (1036, 1435) / (1290, 1415) / (2214, 32) | comes within 90 units within 1 800 ticks: the narrow gap under `solid-06`, and the two freezes found under D-117 (`solid-08`, the top edge) |
 | BO-027 | the debug `boss` scenario, the Player standing still at the far spawn | the run ends in failure within 6 000 ticks (under D-116 the Captain froze under `solid-11-court-column-a`) |

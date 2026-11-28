@@ -87,7 +87,7 @@ The predicate MUST NOT reference:
 - upgrade identity;
 - optional ambience or collectibles.
 
-After arming, the Player must still enter Phoenix Steps and complete the specified Extraction survival countdown.
+After arming, the Player must still enter Phoenix Steps and complete the specified Extraction survival countdown. While `networkBlackout == false` (`< 8/8` Cameras destroyed), holding Phoenix Steps triggers a bounded pursuit wave of up to 4 aware `autonomousInformant` units across the run from `extractionPressureSockets` (`xp-01..04`) at `remainingTicks` `299, 239, 179, 119` (`D-127`, `enemies-and-encounters.md`); achieving `8/8` Network Blackout silences this pursuit (`0` spawns) without changing `extractionArmed`.
 
 ## 6. Receipt
 
