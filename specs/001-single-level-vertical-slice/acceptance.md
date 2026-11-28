@@ -165,6 +165,23 @@ Possible decisions:
 
 Failure does not authorize undocumented exceptions. Correct the slice, update the specification through governance, or record why evidence is insufficient.
 
+## Stage A — Emulated pre-release qualification (D-128)
+
+Before physical `D-020` hardware and five external human playtesters execute Stage B (`EXPANSION_GATE_PASSED` above), a candidate build is evaluated for **Stage A pre-release / TestFlight qualification**:
+
+- `STAGE_A_QUALIFIED`
+- `STAGE_A_FAILED`
+- `STAGE_A_PENDING`
+
+| ID | Stage A requirement | Boundary vs Stage B |
+|---|---|---|
+| `SA-001` | All automated functional, determinism, arena, accessibility, shipping-bundle (`0` duplicate/orphaned `RuntimeAssets` PNGs in `Release`), and `run-receipt-002` (`F-018`) checks pass. | Required for both Stage A and Stage B. |
+| `SA-002` | Cross-ISA replay parity passes across `arm64` (macOS + iOS Simulator) and `x86_64` (`linux/amd64` Swift 6 container) on `RM-001` × 3, `kernel-vectors-001`, `complete-run-vectors-001`, and a full piloted encounter-graph run. | Development/pre-release cross-ISA proof; Stage B `B-002` still requires physical `arm64` `D-020` devices (`D-080`). |
+| `SA-003` | Four-profile iOS Simulator matrix (`667 × 375` SE 3rd gen, `844 × 390` floor viewport, `852 × 393` Dynamic Island standard, ProMotion-class capped at 60 Hz) passes 3 consecutive complete `GameScene` runs (`-SSQA`), 20-restart soak, foreground/background + audio interruption cycles, SE left/right handedness, and 200% Dynamic Type. | Emulated layout/lifecycle proof; Stage B `C-001`–`C-007`, `D-021`, and `T1050` still require physical iPhone 12 / `D-020` capture. |
+| `SA-004` | Scripted `ss-rules-015` bot pacing sweep (`seeds 1–40 × 3 upgrades` across `firstRun`, `competent`, `stealth`, `loud`) verifies legal replay parity and competent winning median inside `5–8` minutes. | Scripted pacing baseline; Stage B `T305` and `G-005` still require human sessions. |
+| `SA-005` | Whole-scene visual review plates (`704 × 326` native, `50%` scale, grayscale, deuteranopia; quiet, legal-encounter, and dense legal-encounter with HUD/field-on) are exported from the shipping renderer; `STAGE_A_QUALIFIED` additionally records explicit `ownerVisualReviewApproved` against `street-corner-approved-concept.png`. | Separates technical plate export from owner visual acceptance per `benchmark-production.md#whole-scene-review-contract`. |
+| `SA-006` | Zero open severity-one or severity-two defects in `DefectRegistry`. | Required for both Stage A and Stage B (`T906`). |
+
 ## D-103 — combat causality
 
 See [combat-causality.md](combat-causality.md) for collision, damage evidence, weapon anchor, upgrade clarity and bounded history. CC-001–CC-007 cover phases 1–2; CC-008 remains phase 3.

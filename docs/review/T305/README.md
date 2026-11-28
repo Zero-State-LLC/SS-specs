@@ -1,5 +1,7 @@
 # T305 evidence — scripted pacing probes (partial)
 
+> **Updated `ss-rules-015` sweep (2026-11-28):** See [`ss-rules-015-pacing-2026-11-28.md`](ss-rules-015-pacing-2026-11-28.md) for the current `ss-rules-015` / `combat-content-010` / `arena-003` 720-run 4-profile sweep (`competent` legal winning median **`5:11`**, `60.8%` win rate, `480/480` replay parity, `SA-004` PASS).
+
 Historical evidence: this report predates D-079. Its 8–12-minute comparisons are retained as measured context; current T305/E-011/G-005 acceptance uses 5–8 minutes.
 
 **Status asked:** record as **PARTIAL**. T305 stays open. These are bot probes, not a person playing. The reconciliation row requires "recorded pacing probes compared against the `E-011` 8–12-minute target" run by a designer or player, and nobody has played yet.

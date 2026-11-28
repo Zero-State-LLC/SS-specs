@@ -309,3 +309,7 @@ Next Player evidence must use the actual selected clip and continuously displaye
 
 
 BP-008 transition reconciliation order (2026-10-19): retain missing-sprite and warm-up records in the renderer diagnostic first; verify neutral/source correspondence before adding idle delivery to the isolated library; then capture entry/exit across observed phases and both motion modes. Preserve the existing missing-art policy and simulation timing. Only introduce additional transition animation after direct-switch footage identifies the defect. Current evidence inventory is runtime docs/review/player-material-renderer-review/transition-coverage-audit.json. Enemy production remains deferred.
+
+### D-128 Stage A / Stage B qualification split (2026-11-28)
+
+Pre-device and TestFlight candidates evaluate `SA-001`–`SA-006` in [acceptance.md](acceptance.md) (`STAGE_A_QUALIFIED` / `STAGE_A_FAILED` / `STAGE_A_PENDING`): automated core/receipt/bundle hygiene, `arm64` + `x86_64` Linux Swift 6 cross-ISA replay parity, four-profile iOS Simulator matrix qualification, scripted `ss-rules-015` bot pacing (`seeds 1–40 × 3 upgrades`), shipping-renderer whole-scene visual review plate export (`704 × 326` native, `50%` scale, grayscale, deuteranopia), and zero open severity-1/severity-2 defects. Stage B (`EXPANSION_GATE_PASSED`) continues to require physical `D-020` arm64 devices (`D-080`), physical iPhone 12 `D-021` profiling, and five external human playtesters (`T903`, `T904`, `G-001`–`G-007`).
