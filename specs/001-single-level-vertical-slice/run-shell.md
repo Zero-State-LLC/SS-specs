@@ -105,8 +105,9 @@ gate `B003`.
 
 ## 7. Decisions this surface owed
 
-Each item below is resolved in the section it names. Returning to the title
-(§ 8.1) is not one of them and stays open.
+Each item below is resolved in the section it names; returning to the title is
+resolved in § 8.1 (`D-126`) via the dedicated Pause surface so the terminal
+panel stays narrow.
 
 ### 7.1 RESOLVED (D-120) — shell control copy
 

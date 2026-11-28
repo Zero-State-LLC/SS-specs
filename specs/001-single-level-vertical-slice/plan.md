@@ -135,10 +135,10 @@ The following artifacts are normative:
 - `contracts/asset-record-001.schema.json`: fail-closed provenance and runtime asset intake record
 - `fixtures/kernel-vectors-001.json` and `fixtures/replay-smoke-001.json`: initial implementation fixtures
 - `completeness-audit.md`: runtime creation gate and evidence boundary
-- `contracts/presentation-assets-003.json`: required runtime-facing HUD, telegraph, objective, and audio IDs
+- `contracts/presentation-assets-004.json`: required runtime-facing HUD, telegraph, objective, and audio IDs
 - `visual-production.md`: blockout-first workflow, provenance, intake, review plates, and budgets
 
-Receipt migration implementation order is T1061: bundle and parity, serializer, archive identity classification, independent actual-output validation, then unchanged golden and persistence checks. Swift needs no general schema engine. Reuse existing validation and runtime CI. Apply contributor Workflows from AGENTS.md: FM-AS-01–FM-AS-07 for bounded testable changes, FM-PS-04 and FM-PS-06 for fail-closed authority, and FM-DOC-01 for explicit contracts. Runtime evidence remains pending, not inferred from schema validity.
+Receipt migration implementation order is T1061: bundle and parity, serializer, archive identity classification, independent actual-output validation, then unchanged golden and persistence checks. Swift needs no general schema engine. Reuse existing validation and runtime CI. Apply contributor Workflows from AGENTS.md: FM-AS-01–FM-AS-07 for bounded testable changes, FM-PS-04 and FM-PS-06 for fail-closed authority, and FM-DOC-01 for explicit contracts. Runtime evidence is verified under T1061 (RC-001–RC-008), never inferred from schema validity alone.
 
 Final art begins only after grayscale blockout, collision truth, Camera truth, and dense-frame readability pass.
 
@@ -192,7 +192,7 @@ Measure on physical iPhone 12 during three consecutive complete runs.
 | Metric | Threshold |
 |---|---:|
 | Frame-time p50 | ≤ 16.67 ms |
-| Frame-time p95 | ≤ 16.67 ms |
+| Frame-time p95 | ≤ 17.0 ms |
 | Frame-time p99 | ≤ 25 ms |
 | Worst gameplay frame | ≤ 50 ms |
 | Sustained presentation | no sustained interval below 55 fps |

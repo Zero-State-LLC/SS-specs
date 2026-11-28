@@ -17,8 +17,8 @@ Civic Pulse remains the only automatic weapon. Its logical weapon anchor equals 
 ## Upgrade clarity
 Retain the required protected SwiftUI overlay, equal ordered cards, no default or timeout. Cards communicate role, practical effect, numerical summary and exclusions; spoken and visual meaning match. Non-color icons, VoiceOver activation and 200% Dynamic Type reflow/scroll are required.
 
-- Signal Jammer: camera contact minus 1/tick (minimum 1); Fog/Observation minus 25%; no Tamper or damage reduction. Phase 3 renders a cyan segmented interference contour only while modification occurs, static under reduced motion.
-- Ricochet Pulse: one additional target within 160 units, full damage, clear LOS, no third hit. Trace only the real pair.
+- Signal Jammer: camera contact minus 1/tick (minimum 1); Fog/Observation minus 25%; M-A and M-B heat reinforcements reduced by 2 (cancelling wave heat spawns, D-113/D-115); no Tamper or damage reduction. Phase 3 renders a cyan segmented interference contour only while modification occurs, static under reduced motion.
+- Ricochet Pulse: defeating an enemy or hitting a damageable Camera continues once to one additional target within 160 units, full damage, clear LOS, no third hit (non-lethal enemy hits do not chain, D-113). Trace only the real pair.
 - Ghost Step: dodge 540 units/s for 0.2 s; cooldown 1.5 s; camera concealment 0.5 s including dodge. Start through start+29 inclusive is 30 ticks. No damage immunity; Fog/Observation and Tamper still apply. Baseline Dodge may share the existing afterimage recipe, but must not display Ghost Step's separate non-color concealment boundary. Phase 3 adds that boundary for the actual immunity window.
 
 Ambush tutorial says TRIPLE DAMAGE, correcting stale D-090 copy without changing damage.

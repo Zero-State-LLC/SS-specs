@@ -59,7 +59,7 @@ Run three consecutive complete runs on a physical iPhone 12 or approved no-bette
 
 - [ ] C-001 No crash, soft lock, memory warning, or unbounded growth.
 - [ ] C-002 Frame-time p50 ≤ 16.67 ms.
-- [ ] C-003 Frame-time p95 ≤ 16.67 ms.
+- [ ] C-003 Frame-time p95 ≤ 17.0 ms (60 Hz target with sub-millisecond CADisplayLink timestamp tolerance).
 - [ ] C-004 Frame-time p99 ≤ 25 ms.
 - [ ] C-005 No gameplay frame exceeds 50 ms.
 - [ ] C-006 No sustained presentation interval falls below 55 fps.

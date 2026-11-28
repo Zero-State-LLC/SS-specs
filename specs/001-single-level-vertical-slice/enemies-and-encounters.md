@@ -71,7 +71,7 @@ All target the Player, use circle collision, obey stable-ID ties, and stop actin
 - Throw cooldown: 180 ticks; first eligible 90 ticks after spawn.
 - Telegraph: 36 ticks and mark the sampled Player position.
 - Place one `receiptMine` at that position, clamped to the nearest valid point within 48 units.
-- Mine arms after 30 ticks, persists 240 ticks, radius 42, and deals 12 damage once on Player entry. Its presentation is the ring in `visual-assets.md` § Vendor mine (D-121). The numbers in this list are unchanged.
+- Mine arms after 30 ticks, persists 240 ticks, radius 42, and deals 12 damage once on Player entry. Its presentation is the ring in `visual-assets.md` § Vendor mine (D-121, D-122). The numbers in this list are unchanged.
 - Maximum two live mines per Vendor; creating a third retires its oldest.
 - Mines are hazards, not targetable entities, and never affect Cameras or enemies.
 
@@ -123,7 +123,7 @@ that moves. It is not an encounter. It has no trigger, no gate, no waves, no
 upgrade, and no completion, and it never blocks the route. It is optional: sneak
 past, ambush it, or be seen and fight.
 
-**Members and routes.** `civic-seam-arena-004` `patrols` lists each member's
+**Members and routes.** `civic-seam-arena-005` `patrols` lists each member's
 archetype and a closed loop of waypoints. Each member spawns **unaware** at its
 first waypoint during the first tick's spawn phase, and follows its loop in
 order, wrapping from last to first.
