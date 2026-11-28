@@ -42,8 +42,7 @@ Source SHA-256: `dd3bd113bcba2a1341781902303d47aafe0912dd9fd2e0df7795800bf3510e7
 - Failed GitHub Actions run: `43779430334`, artifact `app-tests-Debug`, artifact ID `14187829828`. Original archive size: 606,898,760 bytes.
 - `ci-summary.json` is directly exported from the preserved `SSRuntime.xcresult`. It reports 165 passed logical tests, one failed, no skips. Device aggregation includes parameterized executions and reports a different passed count. These counts are not interchangeable.
 - Failed environment: iPhone SE (3rd generation) simulator, iOS 26.2, macOS 15.8.2.
-- `ci-records/` contains all six original JSON attachments and their xcresult export manifest, unchanged.
-- `local-records/` contains all six original attachments from the unchanged focused local retry on iPhone 17 Pro simulator, iOS 26.5. That test passed on November 16 at 01:00 UTC in 19.814 seconds. Different device/OS and focused execution mean this is comparison evidence, not equivalent host-load reproduction.
+- `ci-records/manifest.json` and `local-records/manifest.json` preserve the exact attachment digests and export manifests (the twelve multi-thousand-line raw simulator JSON trace dumps were trimmed from git to keep `SS-specs` lean). That test passed on November 16 at 01:00 UTC in 19.814 seconds. Different device/OS and focused execution mean this is comparison evidence, not equivalent host-load reproduction.
 - Native `ci-summary.json` and original records are authoritative. This analysis does not claim that a sampled texture necessarily reached physical scanout.
 
 ## Reproduce the census and largest gap
