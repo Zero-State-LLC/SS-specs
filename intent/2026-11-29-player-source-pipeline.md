@@ -2,7 +2,7 @@
 
 **Author:** Danny (`scrimshawlife-ctrl`) + Engineering  
 **Date:** 2026-11-29  
-**Status:** draft  
+**Status:** accepted  
 **Next stage:** `spec.md` (amend `controlled-character-source.md` and `benchmark-production.md` BP-002/BP-012 by pointer)
 
 `draft` until the owner accepts. `accepted` authorizes specify. `superseded` replaces this intent.
