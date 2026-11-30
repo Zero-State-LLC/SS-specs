@@ -1,6 +1,16 @@
 # Implementation Tasks
 
-## Current handoff, 2026-11-16
+## Current handoff, 2026-11-30: D-134
+
+- [ ] T1062 Publish accepted D-134 authority consistently across intent, warning contract, plan and acceptance; then adopt its exact commit in the dependent runtime. SS-specs#121, parent#120.
+- [ ] T1063 Verify and repair mine-warning center containment at inside/boundary/outside positions and the former expanded annulus, preserving actual damage and golden replay identities. SS-runtime#294; blocked by published T1062 authority.
+- [ ] T1064 Pin and check a canonical export environment candidate with exact source/dependency/output provenance and repeated real exports. Preserve existing hash mismatches and leave qualification open if approved outputs cannot be reproduced. SS-runtime#295; blocked by T1062.
+- [ ] T1065 Repair bounded HUD/caption readability with both-handed/scaled geometry checks and exact-source native comparisons. Do not change art, collision or combat. SS-runtime#296; blocked by T1062.
+- [ ] T1066 Deliver authored-scale prop/Player in-scene comparisons, explicitly retaining unknown Meshy roots and no production scale change. SS-runtime#297; blocked by T1062, independent of T1065.
+
+Existing completed task history is unchanged. These slices use existing T1058/BP-007/BP-009 seams and do not close owner/device/merge gates by implementation alone.
+
+## Historical handoff, 2026-11-16
 
 T1042–T1046 trace to the approved [D-104 whole-scene clarification](decisions.md#d-104-clarification-whole-scene-benchmark-2026-11-16) and [whole-scene review contract](benchmark-production.md#whole-scene-review-contract). T1042 covers integrated scene comparisons, T1043 Camera fidelity/playback, T1044 admission, T1045 Player source/playback, and T1046 remaining shared-world/QA evidence. Keep all existing task completion states unchanged. Spec clarification completion is not implementation or visual acceptance. D-105 still permits diagnostic device checks before art acceptance.
 
@@ -249,6 +259,11 @@ A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship th
 
 | Task | Status | Blocker | Required owner / input | Evidence required |
 |---|---|---|---|---|
+| T1062 | IN_PROGRESS | Publication and independent review | Owner intent accepted November30; specification reviewer | Consistent accepted artifacts, validator pass and exact published pin |
+| T1063 | BLOCKED | Published T1062 authority | Runtime implementer and independent reviewer | Warning/damage boundary tests, unchanged golden replays and parity |
+| T1064 | BLOCKED | Published T1062 authority and reproducible environment | Export implementer; canonical provenance if unavailable | Exact pinned environment, repeated matching approved exports or retained mismatch report |
+| T1065 | BLOCKED | Published T1062 authority | Runtime implementer and visual reviewer | Native HUD geometry and before/after legal captures, unchanged authority/art |
+| T1066 | BLOCKED | Published T1062 authority | Capture implementer; owner for any later proportion change | Source-attributed current-scale in-scene comparison and explicit unknown roots |
 | T101 | NOT_RUN | Legacy test suite and build environment at the frozen SHA `3b20d88` are NOT_COMPUTABLE; deterministic-kernel tests are unrecovered | Developer with legacy-repo access performs the recovery; owner specialist approves | A recovered, runnable deterministic-kernel test suite with recorded results at the frozen SHA |
 | T105 | STANDING_GATE | Legacy migration is not complete; the gate is active until every copied source is approved | Every copied source carries an approved record before migration closes (owner specialist Danny) | An approved record per copied source (asset-record / admission decision) plus a migration-close note |
 | T305 | PARTIAL | Scripted probes only ([`docs/review/T305`](../../docs/review/T305/README.md), SS-runtime `06561a9`): 240 headless bot runs, seeds 1–20. Completed runs last 3:02–6:40 (median 3:43 for the 7 legal `competent` successes) against the then-current 8–12-minute target (superseded by D-079). No person has played a probe, so first-run learning time and competent human pace are unmeasured; the `T303-T404` range citation is not accepted | Designer / player runs the probes on a device (owner specialist Danny) | Recorded human pacing probes compared against the current `E-011` 5–8-minute target (D-079, later pacing refinements D-090/D-093/D-101) |

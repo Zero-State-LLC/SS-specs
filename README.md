@@ -92,6 +92,7 @@ Non-trivial or feature-sized work starts with [`intent/`](intent/README.md) befo
 43. [Spec Kit checklist stub](docs/spec-kit/checklist.md)
 44. [Spec Kit analyze stub](docs/spec-kit/analyze.md)
 45. [Spec Kit converge stub](docs/spec-kit/converge.md)
+46. [D-134 readability and canonical export reconciliation](specs/001-single-level-vertical-slice/readability-reconciliation.md)
 
 Implementation belongs in a separate runtime repository. This repository defines product intent, contracts, decisions, and acceptance evidence.
 

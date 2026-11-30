@@ -1,5 +1,9 @@
 # Acceptance and Expansion Gates
 
+## D-134 evidence clarification
+
+[Readability reconciliation](readability-reconciliation.md) adds verification cases to existing T1058/BP-007/BP-009 scope, not new registry gates. Require mine warning boundary/annulus tests plus unchanged actual damage and replay checks; native HUD geometry and before/after captures across supported layouts; source-attributed, authored-scale prop comparisons; and fully pinned canonical export identity with repeated byte-identical approved outputs. Missing provenance or any expected-hash mismatch leaves canonical reproduction unqualified. Other platforms are separately reported, never treated as canonical passes. No synthetic test, decoded image or environment pin substitutes for native visual, physical-device or human acceptance. Existing Player approval remains intact; new visual changes require their own review.
+
 Status: BASELINE  
 Feature: SS-001
 

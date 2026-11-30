@@ -291,7 +291,11 @@ BP-001/BP-010 Camera field contrast follow-through: use the researched compariso
 
 BP-001 street-surface follow-through: use the researched shared-sample surface clarification in benchmark-production.md. Keep review patches/details editable and separate from arena data; preserve texture density through cropped edge tiles and apply the same projection as fields. Compare the existing plain fixture before legal-encounter integration.
 
-## Current execution order: 2026-11-16
+## D-134 execution order: 2026-11-30
+
+Publish the accepted [readability reconciliation](readability-reconciliation.md) before runtime adoption. Then run independent vertical slices: (1) exact spec-pin adoption and warning boundary repair under T1058 with unchanged damage/replay checks, (2) fail-closed canonical export environment qualification tooling retaining #291 mismatches, (3) bounded HUD/caption readability repair with native before/after evidence, and (4) authored-scale prop/Player comparison without root inference or art replacement. Reuse existing test seams and existing CI. Apply AGENTS.md Workflows, FM-AS-01–FM-AS-07, FM-PS-04/FM-PS-06 and FM-DOC-01. The first slice is not a prerequisite for the other runtime slices once authority is published. All remain behind independent review and their existing visual/device/merge gates.
+
+## Historical execution order: 2026-11-16
 
 The owner selected the BP-001 midpoint basis at 2026-11-16 01:39:04 UTC; see the [D-108 clarification](decisions.md#d-108-clarification-bp-001-midpoint-selected-2026-11-16) for exact runtime comparison paths. The later overall-scene correction and approved [D-104 clarification](decisions.md#d-104-clarification-whole-scene-benchmark-2026-11-16) control current sequencing: bounded whole-scene and material diagnostics, explicit deficit review against the original concept, then breadth-first family continuation behind the fidelity gate. Shared integration is reviewed throughout, not postponed until after environment delivery. Follow [benchmark production](benchmark-production.md) and [kanban](../../docs/kanban.md). Preserve original release5/13 and 0.375s settle; no recorder work. Runtime implementation is coordinator-owned. Numerical source elevation, final zoom, production admission, merge and receipt adoption are not approved. Diagnostic device sessions remain allowed under D-105, but final physical/human acceptance remains separate. The older evidence and continuation notes below remain historical, not the current production order.
 
