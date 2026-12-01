@@ -244,7 +244,7 @@ T301 and T700 were implemented but uncited until SS-runtime #83 (merged 2026-09-
 
 The checkbox rows in this file are the canonical task-status source; docs/kanban.md is a planning mirror, not an independent closure ledger. T807 remains checked on the recorded SS-runtime #32 evidence for bundle exclusions. That historical check does not approve the current D-104 production revision or close its open tasks. No new acceptance is inferred from the mirror.
 
-The 28 unchecked tasks across this file are **not agent-closable** without external evidence or an owner decision. None may close on the strength of a harness alone. They group into six kinds, each with its required owner or input (each task appears once; the table below gives detailed blockers):
+The 33 unchecked tasks across this file are **not agent-closable** without external evidence or an owner decision. None may close on the strength of a harness alone. They group into seven kinds, each with its required owner or input (each task appears once; the table below gives detailed blockers):
 
 - **Device (iPhone 12 performance floor / supported matrix)** — T406, T606, T901, T905, T1050.
 - **Human judgment / decision** — T306, T506, T802, T804, T806, T902, T907, T908 (the expansion gate and any D-register decision require the owner specialist, Danny).
@@ -252,6 +252,7 @@ The 28 unchecked tasks across this file are **not agent-closable** without exter
 - **Legacy archaeology** — T101, T105.
 - **Developer (defect closure)** — T906.
 - **Human pacing / playtests** — T305, T903, T904.
+- **D-134 readability and export reconciliation** — T1062, T1063, T1064, T1065, T1066 (independent review, owner visual decisions, and canonical export provenance).
 
 A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship the peak-density profiler, replay matrix, playtest loader, gate registry, defect registry, release-evidence store, and expansion-gate report; each stays a collector until it has captured a real device run, a named participant, or a recorded decision. The pending decisions **D-020** (which physical devices are approved equivalents for the four device classes) and **D-021** (the exact measured ceilings) remain `DECISION_PENDING` and MUST NOT be replaced with invented answers; they block the device-class tasks until the owner records them.
 
