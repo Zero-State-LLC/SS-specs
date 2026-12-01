@@ -1,15 +1,10 @@
-# Run Shell — Title and Terminal Surfaces
+# Run Shell — Title, Pause, and Terminal Surfaces
 
-Status: PROPOSED
+Status: CANONICAL
 Feature: SS-001
-Contract version: `run-shell-001` (proposed)
+Contract version: `run-shell-001`
 
-> **This document is not canonical.** It records behaviour already shipped in
-> the runtime so the specification stops trailing the implementation, and it
-> isolates the decisions still owed. `intent/run-shell-surfaces.md` is `accepted`
-> and authorizes specify; this document remains `PROPOSED` until a human accepts
-> it. Sections marked **OPEN** are unanswered and MUST NOT be implemented from
-> this file.
+> **Canonical shell contract (D-126).** Promotes the title, pause, and terminal surfaces to canonical authority so launch, in-run pause navigation, Settings access, Court rehearsal, Daily Run medals, and terminal reporting share one deterministic presentation boundary.
 
 ## 1. Why this exists
 
@@ -24,8 +19,7 @@ won, and restarts by reaching for a screenshot cannot produce clean evidence.
 
 ## 2. Scope
 
-This document covers both shell surfaces: the **title surface** the app presents
-on launch, and the **terminal surface** it presents once a run is over.
+This document covers all three shell surfaces: the **title surface** the app presents on launch, the **pause surface** presented when an active run is paused or interrupted, and the **terminal surface** it presents once a run is over.
 
 Neither shell surface is a HUD element. `hud-tutorial-001` owns the layout
 table for HUD present *during play*; a surface shown after the run has ended
@@ -77,6 +71,11 @@ state digest is unaffected, and no authoritative field is introduced.
 | restart control | `RESTART` (D-120) |
 | title, start control | `START` (D-120) |
 | title, settings control | `SETTINGS` (D-120) |
+| pause heading | `PAUSED` (D-126) |
+| pause, resume control | `RESUME` (D-126) |
+| pause, restart control | `RESTART` (D-126) |
+| pause, settings control | `SETTINGS` (D-126) |
+| pause, return-to-title control | `TITLE` (D-126) |
 | title, daily label | `DAILY RUN · <YYYY-MM-DD>` (UTC date of the seed) |
 | share control | `SHARE` |
 | rehearse control | `REHEARSE COURT` |
@@ -88,9 +87,7 @@ for these events in its accessibility captions ("Run complete", "Player down"),
 uppercased per the `hud-tutorial-001` presentation rule. They are reused rather
 than authored, so caption and panel cannot drift apart.
 
-`RESTART`, `START`, and `SETTINGS` are the exact labels of the controls that
-already exist (D-120). This contract records them. It does not rename them, and
-it does not add a control. Returning to the title (§ 8.1) stays open.
+`RESTART`, `START`, and `SETTINGS` preserve the exact D-120 labels, and D-126 adds the dedicated Pause overlay controls (`RESUME`, `RESTART`, `SETTINGS`, `TITLE`) resolving § 8.1 without adding clutter to the terminal card.
 
 ## 6. Restart
 
@@ -180,15 +177,20 @@ from § 5 under the wordmark.
   continues to hold — a settings change moves nothing but the declared
   presentation metadata.
 
-### 8.1 Returning to the title
+### 8.1 Returning to the title and the Pause surface (D-126)
 
-A run reaching a terminal outcome presents the terminal surface (section 4),
-**not** the title surface. Restart from there begins a new run directly, as
-specified in section 6.
+A run reaching a terminal outcome presents the terminal surface (section 4), **not** the title surface. Restart from the terminal panel begins a new run directly, keeping the terminal panel narrow as specified in section 6.
 
-Whether the terminal surface should additionally offer a route back to the title
-is **OPEN**. It is not required by anything, and adding a second control to that
-panel trades against the deliberate narrowness of section 6.
+Pressing the HUD Pause control during an active run (or leaving the foreground under § 13.1) freezes authoritative simulation (`PC-008`), clears held movement input and any buffered Dodge (`PC-009`), and presents a centered **Pause surface** (`PAUSED`) over a scrim instead of jumping directly into Settings:
+
+| Control | Effect |
+|---|---|
+| `RESUME` | dismisses the Pause surface and resumes the run without advancing ticks while paused |
+| `RESTART` | dismisses Pause and restarts the run from tick 0 on the current seed (`FR-004`, `B-003`) |
+| `SETTINGS` | opens `SettingsView` as a modal sheet over Pause; dismissing Settings returns to the Pause surface |
+| `TITLE` | ends the paused session cleanly without writing a terminal receipt and returns to the title surface (§ 8) |
+
+Every Pause control is at least 44 × 44 points, centered inside the safe rectangle, VoiceOver-labeled, and scrollable at 200% Dynamic Type.
 
 ## 10. Daily Run and ghost (D-081)
 
@@ -411,7 +413,7 @@ definition. Pause, interruptions (§ 13) and input behave exactly as in a run.
 
 ## 9. Acceptance vectors
 
-Proposed, pending acceptance of this document.
+Canonical acceptance vectors for `run-shell-001`.
 
 | ID | Scenario | Expected |
 |---|---|---|
@@ -457,3 +459,7 @@ Proposed, pending acceptance of this document.
 | RS-040 | a later run on the same seed reaches the Court | its snapshot replaces the earlier one |
 | RS-041 | Share after a success / a failure / an invalid run | the second line is `INCIDENT REPORT · DATE <date>`; the third is `OUTCOME: SUBJECT EXTRACTED` / `SUBJECT DETAINED` / `REPORT VOID` |
 | RS-042 | Share | the rows read `TIME UNDER OBSERVATION`, `CAMERAS TAMPERED WITH`, `PEAK DETECTION`; medals stay last |
+| RS-043 | Pause pressed during an active run | `PAUSED` overlay presents `RESUME`, `RESTART`, `SETTINGS`, and `TITLE`; held input cleared; zero ticks advance |
+| RS-044 | `SETTINGS` opened from Pause and dismissed | returns to `PAUSED` overlay with updated presentation settings applied live (`ER-007`) |
+| RS-045 | `RESTART` pressed from Pause | dismisses Pause and restarts initial authoritative state on the same seed (`B-003`) |
+| RS-046 | `TITLE` pressed from Pause | returns cleanly to the title surface with zero simulation ticks on title and no terminal receipt archived |

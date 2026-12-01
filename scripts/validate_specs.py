@@ -59,8 +59,36 @@ def validate_instance(instance_rel: str, schema_rel: str, label: str | None = No
 
 # 3. Machine artifacts conform to the schema that governs them.
 validate_instance("contracts/civic-seam-arena-004.json", "contracts/civic-seam-arena-004.schema.json")
+validate_instance("contracts/arena-presentation-001.json", "contracts/arena-presentation-001.schema.json")
 validate_instance("fixtures/replay-smoke-001.json", "contracts/runtime-kernel-001.json")
 validate_instance("contracts/camera-placement-001.json", "contracts/camera-placement-001.schema.json")
+validate_instance("contracts/visual-language-002.json", "contracts/visual-language-002.schema.json")
+validate_instance("contracts/clip-metadata-002.json", "contracts/clip-metadata-002.schema.json")
+validate_instance("contracts/presentation-assets-004.json", "contracts/presentation-assets-004.schema.json")
+
+# 3z. Semantic validation of clip-metadata-002 timing & arena-presentation-001 solid parity.
+cm2_doc = documents.get(ROOT / "contracts/clip-metadata-002.json")
+if isinstance(cm2_doc, dict):
+    max_int = (1 << 63) - 1
+    for clip in cm2_doc.get("clips", []):
+        timing = clip.get("timing", {})
+        units = timing.get("frameUnits", [])
+        if len(units) != len(clip.get("frameIds", [])):
+            err(f"clip-metadata-002 {clip.get('clipId')}: frameUnits count != frameIds count")
+        if sum(units) > max_int:
+            err(f"clip-metadata-002 {clip.get('clipId')}: frameUnits sum overflow")
+        for d in clip.get("directions") or [None]:
+            sel = [u for f, u in zip(clip.get("frameIds", []), units) if d is None or f"_{d}_" in f]
+            if not sel or sum(sel) * 60 > max_int:
+                err(f"clip-metadata-002 {clip.get('clipId')}: invalid direction {d} timing")
+
+ap_doc = documents.get(ROOT / "contracts/arena-presentation-001.json")
+arena_doc = documents.get(ROOT / "contracts/civic-seam-arena-004.json")
+if isinstance(ap_doc, dict) and isinstance(arena_doc, dict):
+    expected_solids = [s["id"] for s in arena_doc.get("permanentSolids", [])]
+    got_solids = [s["solidId"] for s in ap_doc.get("solids", [])]
+    if got_solids != expected_solids:
+        err("arena-presentation-001 solids list does not match civic-seam-arena-004 permanentSolids")
 
 # 3a. The placement instance is the arena's authored socket inventory wrapped
 # in the placement identity fields (D-066). The schema proves each socket is

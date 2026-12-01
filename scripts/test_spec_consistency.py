@@ -156,7 +156,7 @@ class SpecConsistencyTests(unittest.TestCase):
         self.assertIn("evidence-only", surface)
 
     def test_environment_inventory_matches_manifest(self):
-        manifest = json.loads((ROOT / "contracts/presentation-assets-003.json").read_text())
+        manifest = json.loads((ROOT / "contracts/presentation-assets-004.json").read_text())
         ids = manifest["environmentAssetIds"]
         prose = (SPEC / "visual-assets.md").read_text()
         declared = re.search(r"The array names (\d+) IDs:", prose)
@@ -174,6 +174,40 @@ class SpecConsistencyTests(unittest.TestCase):
             covered.extend(subset)
         self.assertEqual(set(covered), set(ids))
         self.assertEqual(len(covered), len(set(covered)))
+
+    def test_stage1_25d_contracts_and_canonical_shell(self):
+        versions = json.loads((ROOT / "contracts/versions.json").read_text())
+        cc = versions["componentContracts"]
+        self.assertEqual(versions["rulesetVersion"], "ss-rules-014")
+        self.assertEqual(versions["contentVersion"], "civic-seam-content-009")
+        self.assertEqual(versions["arenaVersion"], "civic-seam-arena-004")
+        self.assertEqual(cc["visualLanguage"], "visual-language-002")
+        self.assertEqual(cc["clipMetadata"], "clip-metadata-002")
+        self.assertEqual(cc["presentationAssets"], "presentation-assets-004")
+        self.assertEqual(cc["arenaPresentation"], "arena-presentation-001")
+        self.assertEqual(cc["runShell"], "run-shell-001")
+
+        vl2 = json.loads((ROOT / "contracts/visual-language-002.json").read_text())
+        self.assertEqual(vl2["filtering"], "linearWithMipmaps")
+        self.assertEqual(len(vl2["atlases"]), 8)
+        self.assertTrue(all(a.endswith(".spriteatlas") for a in vl2["atlases"]))
+        self.assertFalse(vl2["readability"]["runtimeOutlineReadback"])
+
+        cm2 = json.loads((ROOT / "contracts/clip-metadata-002.json").read_text())
+        by_id = {c["clipId"]: c for c in cm2["clips"]}
+        self.assertEqual(len(by_id["player_move"]["frameIds"]), 64)
+        self.assertEqual(len(by_id["player_settle"]["frameIds"]), 16)
+        self.assertTrue(by_id["autonomousInformant_anticipate"]["loop"])
+        self.assertIn("algorithmicModerate_idle", by_id)
+        self.assertIn("algorithmicModerate_move", by_id)
+
+        shell = (SPEC / "run-shell.md").read_text()
+        self.assertIn("Status: CANONICAL", shell)
+        for label in ("`PAUSED`", "`RESUME`", "`RESTART`", "`SETTINGS`", "`TITLE`"):
+            self.assertIn(label, shell)
+
+        hud = (SPEC / "hud-tutorial.md").read_text()
+        self.assertIn("3 HITS • DESTRUCTION ADDS EXPOSURE", hud)
 
     def test_whole_scene_benchmark_authority_and_traceability(self):
         # Documentation consistency only, never a visual acceptance test.

@@ -1,7 +1,7 @@
 # Animation and Motion Specification
 
-Status: BASELINE  
-Feature: SS-001  
+Status: BASELINE
+Feature: SS-001
 Animation version: `animation-civic-seam-001`
 
 ## 1. Principle
@@ -24,25 +24,27 @@ The authoritative event marker belongs in clip metadata. Runtime code MUST NOT i
 
 ### Player
 
-`idle ↔ move → dodge → recover`  
-`idle/move → hurt → prior locomotion`  
-`any living → defeat`  
+`idle ↔ move → settle → idle`
+`idle/move/settle → dodge → recover`
+`idle/move/settle → hurt → prior locomotion`
+`any living → defeat`
 `eligible → extraction → complete`
 
 Rules:
 
-- Defeat and extraction are terminal presentation states.
+- Defeat and extraction are terminal presentation states (`player_defeat` 6 frames × 4 directions; `player_extraction` 8 frames × 4 directions).
+- Releasing movement from `player_move` plays `player_settle` (`0.375s`, 4 frames × 4 directions at `3/32s` holds) before `player_idle` unless interrupted (`D-126`; skipped under Reduced Motion).
 - Hurt may interrupt cosmetic locomotion but not authoritative input unless the simulation says so.
 - Ghost Step immunity begins and ends from simulation events, not afterimage visibility.
 - Movement animation speed may follow speed bands, but animation must not change authoritative velocity.
 
 ### Standard enemy
 
-`idle ↔ move → anticipate → commit → move`  
-`living → hurt`  
+`idle ↔ move → anticipate → commit → move`
+`living → hurt`
 `living → defeat`
 
-Clips present the authoritative states in `enemies-and-encounters.md`: `idle` is zero velocity, `move` is every locomotion state (approach, orbit, pursue, keep range, cooldown), and anticipate/commit are the attack. The Cable-Car Correlator alone has a stationary `RECOVER` and therefore a `recover` clip of exactly 45 ticks. The Autonomous Informant's only state is `PURSUE`, which its pursuit anticipation clip already presents, so it has no `move` clip. No standard enemy has an acquire state, so none has an acquire clip (D-071).
+Clips present the authoritative states in `enemies-and-encounters.md`: `idle` is zero velocity, and `move` presents every non-zero locomotion velocity — including unaware drift, Transit Patrol waypoint travel, approach, orbit, pursue, keep range, and moving cooldown (`D-126`). Anticipate/commit present the attack. The Cable-Car Correlator alone has a stationary `RECOVER` (`45` ticks). The Autonomous Informant's pursuit clip (`autonomousInformant_anticipate`, `state: pursuit`) is **looping** (`loop: true`, 8 frames × 4 directions) so it runs continuously throughout pursuit until contact (`autonomousInformant_commit`) or defeat (`D-126`). No standard enemy has an acquire state, so none has an acquire clip (D-071).
 
 A standard enemy's commit clip presents the tick its attack resolves (D-072). The Fog Analytics Cloud, Sutro Signal Witch, and Victorian Vendor resolve on the tick they leave telegraph for cooldown, and their commit plays for its duration from that tick. The Cable-Car Correlator's commit presents its charge. The Autonomous Informant, which has no attack, presents its commit on its own contact hit (`playerDamaged` from that Informant). No standard enemy emits an event when its attack resolves, so the presentation layer reads the resolution tick from consecutive authoritative states.
 
@@ -88,6 +90,7 @@ Each attack clip runs the wind-up and lands `bossAttackStarted` on the resolve
 frame, so its duration MUST equal that attack's telegraph window. The Captain
 also has:
 
+- `algorithmicModerate_idle` (4 frames × 4 directions, stationary neutral between attacks) and `algorithmicModerate_move` (8 frames × 4 directions, orbital/routing locomotion between attacks) so the Captain never falls back to a blockout (`D-126`);
 - phase transition, equal to the 45-tick transition recovery;
 - stagger;
 - defeat.
@@ -200,7 +203,7 @@ under Reduced Motion) and § 10.
 | Camera kill | `cameraDestroyed` | lens shatter and spark burst, 50 ms hit-stop, small shake | static crack and field cut, 50 ms hit-stop, no shake |
 | Network Blackout | `allCamerasDestroyed` | every Camera field cascades off in stable-ID order over 1.5 s while the scene dims (never brightens), `NETWORK BLACKOUT` title card | static `NETWORK BLACKOUT` banner, no luminance change |
 | Boss phase break | `bossPhaseChanged` | phase name slams in and a ring releases from the Captain, 90 ms hit-stop (Captain class), small shake | phase name cuts in, 90 ms hit-stop, no shake |
-| Heat reinforcements | `waveStarted` with heat reinforcements (D-083) | chevrons at the screen edge point toward the spawn sockets | static edge chevrons |
+| Heat reinforcements | `waveStarted` with heat reinforcements (D-083) | chevrons at the screen edge point toward the active encounter's spawn sockets (`D-126`) | static edge chevrons |
 
 The Blackout dim is a darkening, not a flash, so `forbidFullScreenWhiteFlash`
 holds. Under Reduced Flash the scene luminance does not change at all

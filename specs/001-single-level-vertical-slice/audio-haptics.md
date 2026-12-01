@@ -12,10 +12,13 @@ Audio and haptics project authoritative events. They never create, delay, cancel
 | Master | 100% | 0–100 |
 | Music | 70% | 0–100 |
 | Effects | 85% | 0–100 |
-| Voice/captions | 100% | 0–100 |
 | Haptics | 80% | 0–100 |
 
-Settings are local, independent, and excluded from replay authority.
+Settings are local, independent, applied live on change, and excluded from replay authority. The legacy `Voice/captions` slider bus is retired (`D-126`): no voice-over audio assets exist in SS-001, and on-screen captions are governed by the explicit Captions mode (`Important` / `All` / `Off`) below.
+
+### Persistent engine and per-cue calibration (D-126)
+
+Runtime audio playback MUST use a single persistent `AVAudioEngine` graph initialized at launch with pre-decoded `AVAudioPCMBuffer` assets in memory, a bounded 8-voice `AVAudioPlayerNode` priority pool, and one shared `AVAudioUnitTimePitch` node for pitch-shifted variants (`camera_network_tamper` and stealth takedown `impact_enemy`) — never spawning or starting a fresh `AVAudioEngine` or decoding `.m4a` files on the main thread during gameplay ticks. Each `asset-record-001` audio/music entry may specify an optional `gainDb` trim (`-48` to `+12` dB) and `deliveredSha256` digest of the bundled `.m4a` asset so loud or bright cues (`camera_hit_02`, `exposure_state_up`) remain spectrally and dynamically balanced without altering mix-bus sliders.
 
 ## Priority
 
@@ -61,7 +64,7 @@ At most eight effects voices play simultaneously. A higher-priority event steals
 - Weapon fire: maximum one voice per 6 ticks.
 - Enemy impacts: maximum two voices per tick; use highest actual damage then lowest target ID.
 - Player damage: maximum one voice/haptic per 15 ticks.
-- Lethal warning (D-119): the haptic fires on the rising edge, and again only after the warning has been off for 60 ticks. `player_lethal_warning` is the priority-1 cue id. It is not listed in `presentation-assets-003` `audioEventIds` until a playable master is admitted, because every id in that list is delivered audio. Until then the runtime emits no cue for it; the haptic and the `LETHAL THREAT` caption are the carriers. No admitted file is that master. `legacy-admission.md` closes approximate substitution, and an exact reuse may not take a sound that already carries a different SS-001 event. `trace_warning` carries `boss_telegraph_safetyRationale`, `player_death` is the death, `player_damage` is a hit already taken, and `sfx_boss_activated` is the phase assertion. Do not substitute one of them, and do not register a generated stand-in as an exact match.
+- Lethal warning (D-119, D-126): the haptic and `player_lethal_warning` cue fire on the rising edge, and again only after the warning has been off for 60 ticks. `player_lethal_warning` is priority 1 and registered in `presentation-assets-004` `audioEventIds`, backed by an original project-owned two-tone civic proximity warning master (never reusing `trace_warning`, `player_death`, `player_damage`, or `sfx_boss_activated`). If unbacked, the haptic and `LETHAL THREAT` caption remain the carriers.
 - Camera hits: one per Camera per tick.
 - Multiple Camera destructions: play one destruction per Camera, but one Tamper cue whose pitch variant encodes count 1, 2, or 3+.
 - Detection transitions: one old-to-final cue per tick.
@@ -78,20 +81,22 @@ Each state names one music asset, and ambience is a separate bus. These are asse
 | Music state | Asset ID |
 |---|---|
 | explore | `music_explore` |
-| observed | `music_observed` |
+| observed | `music_observed` (distinct tension bed; must not alias `music_explore` once admitted) |
 | lockdown | `music_lockdown` |
 | boss | `music_boss` |
 | extraction | `music_extraction` |
-| terminal | `music_terminal` |
+| terminal (fallback) | `music_terminal` |
+| terminal (victory) | `music_terminal_victory` (falls back to `music_terminal` when unbacked) |
+| terminal (defeat / invalid) | `music_terminal_defeat` (falls back to `music_terminal` when unbacked) |
 | (ambience bed) | `ambience_civic_seam` |
 
-`presentation-assets-003` registers them as `musicAssetIds` so the runtime bundle filter can reach them; without that registration a delivered music file is unreachable and cannot ship. A state whose asset is not accepted plays no music, and the run continues on the remaining beds.
+`presentation-assets-004` registers them as `musicAssetIds` so the runtime bundle filter can reach them; without that registration a delivered music file is unreachable and cannot ship. Outgoing beds MUST `.stop()` once their crossfade reaches zero gain so silent player nodes do not consume mixer CPU. A state whose asset is not accepted falls back cleanly (or plays no music), and the run continues on the remaining beds.
 
-### Network Blackout drop (D-088)
+### Network Blackout drop (D-088, D-126)
 
-On `allCamerasDestroyed` the current music bed ducks to silence over 0.1 s,
-holds silence for 1.0 s, and returns over 0.5 s. The existing `network_blackout`
-cue plays at the start of the silence, so the payoff is heard alone. This is
+On `allCamerasDestroyed` both the current music bed and `ambience_civic_seam` duck to silence over 0.1 s,
+hold silence for 1.0 s, and return over 0.5 s. The existing `network_blackout`
+cue plays at the start of the silence, so the payoff is heard alone against true silence. This is
 presentation only: the music state machine does not change, and captions and
 haptics are unchanged.
 

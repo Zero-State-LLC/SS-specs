@@ -105,7 +105,7 @@ Preserve those cycle durations for the first comparison. Sixteen equal holds ove
 
 The Informant's `autonomousInformant_anticipate` presents continuous `PURSUE` but is currently a three-frame, non-looping attack-family record (D-071). It needs an explicit pursuit playback decision after a movement sample; do not declare it a completed walk or add a new gameplay state. Its contact commit remains tied to its own damage event. The Captain has attack/state clips, not an invented walk. Elite dash and all attack/reaction clips retain their state/event windows. No 16-frame requirement is imposed on non-locomotion clips merely to inflate frame counts.
 
-The [exact timing migration design](animation-timing-migration.md) defines the proposed versioned representation, affected runtime consumers and validation vectors. It does not itself migrate the delivered metadata.
+The [exact timing migration design](animation-timing-migration.md) defines the versioned representation, affected runtime consumers and validation vectors. **D-126 amendment (2026-11-28):** `contracts/clip-metadata-002.json` activates rational `timing: { unitsPerSecond, frameUnits }` across all 62 clips: `player_move` retains 16 distinct chronological frames × 4 facings (`32` units/s) plus `player_settle` (`4` frames × 4 facings at `3/32 s` holds = `0.375 s`); standard enemies, `improperSearchDaemon_pursuit` (`6/112 s` holds = `3/7 s` cycle), `autonomousInformant_anticipate` (`loop: true` continuous pursuit), and new `algorithmicModerate_idle` / `algorithmicModerate_move` use 8–12 distinct rational-timed locomotion frames × 4 facings without altering authoritative speed or attack windows.
 
 ## BP-004 — complete Camera sheet and persistent states
 

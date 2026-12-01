@@ -8,7 +8,7 @@ Verdict: `RUNTIME_CONTRACT_COMPLETE_EVIDENCE_PENDING`
 
 | Surface | Canonical artifact |
 |---|---|
-| Product/scope | `spec.md`, constitution 1.1.0 |
+| Product/scope | `spec.md`, constitution 1.2.0 |
 | Platform/performance targets | `plan.md`, `acceptance.md` |
 | Simulation authority | `simulation-order.md`, runtime kernel schema |
 | Input/movement/collision/Dodge | `player-controller.md` |

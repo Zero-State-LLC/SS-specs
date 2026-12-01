@@ -75,6 +75,9 @@ Contact damage is continuous and has no invulnerability window. The sum is cappe
 
 Default is left virtual stick, right dodge button, top-corner pause; handedness mirrors stick and dodge. Control placement may change, but normalized commands and mechanics may not. Touch targets are at least 44×44 points and remain inside safe areas on every target device.
 
+- **Floating-origin virtual stick (D-126):** While idle, the movement stick renders at its resting `UI-001` anchor. When a touch begins anywhere inside the active `stickZone` (excluding Pause and Dodge hit rects), the stick base relocates to that touch-down point for the duration of that touch and returns to the resting `UI-001` anchor on release or cancel. Multi-touch sequences simultaneously starting Stick and Dodge in a single touch callback MUST route both touches independently without dropping either.
+- **2.5D camera-space stick mapping & sub-unit presentation (D-125, D-126):** Screen-space stick deflection maps through the magnitude-preserving inverse `-45°` ground rotation so pushing up/down/left/right on screen moves the Player up/down/left/right in the projected 2.5D view while preserving exact radial dead-zone, unit-circle clamping, and maximum speed `240`. Presentation snapshots expose exact fractional Q8 world positions (`Double(raw) / 256.0`) rather than integer-truncated coordinates so slow and diagonal motion never stair-steps on Retina displays; authoritative simulation remains 100% integer Q8.
+
 ## Golden vectors
 
 | ID | Scenario | Expected |
