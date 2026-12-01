@@ -2,8 +2,8 @@
 
 Status: BASELINE
 Feature ID: SS-001
-Ruleset version: `ss-rules-014`
-Arena version: `civic-seam-arena-004`
+Ruleset version: `ss-rules-015`
+Arena version: `civic-seam-arena-005`
 
 ## 1. Product intent
 

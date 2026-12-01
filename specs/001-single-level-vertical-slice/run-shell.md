@@ -105,8 +105,9 @@ gate `B003`.
 
 ## 7. Decisions this surface owed
 
-Each item below is resolved in the section it names. Returning to the title
-(§ 8.1) is not one of them and stays open.
+Each item below is resolved in the section it names; returning to the title is
+resolved in § 8.1 (`D-126`) via the dedicated Pause surface so the terminal
+panel stays narrow.
 
 ### 7.1 RESOLVED (D-120) — shell control copy
 
@@ -303,8 +304,8 @@ authoritative state, and none changes rules, the digest, or the receipt.
 | `GHOST` | the authoritative `quietApproach` (exposure.md, D-101) is still `true`: the Detection State never reached `tracked` before M-C activated |
 | `SHADOW` | no Transit Patrol member was alerted before M-A's first `waveStarted` (slipped past) |
 | `BLACKOUT` | Network Blackout (all eight Cameras destroyed) |
-| `SURGICAL` | the Player ends with at least half of `player.integrity` |
-| `SWIFT` | elapsed time is under 5:30 (19,800 ticks) |
+| `SURGICAL` | cumulative Integrity lost across the run is at most 75 (`player.damageTaken <= 75`, `D-127`) |
+| `SWIFT` | elapsed time is under 4:45 (17,100 ticks, `D-127`) |
 
 - **On the run card:** a `MEDALS` row lists the medals earned, each marked
   `NEW` if this is the first time today. A failed run shows no medal row, and neither does a successful run that
@@ -436,7 +437,7 @@ Canonical acceptance vectors for `run-shell-001`.
 | RS-017 | run ends in failure with a stored best | no ghost row (a failed run is never "faster") |
 | RS-018 | a success that stayed below `tracked` until M-C | `GHOST` earned |
 | RS-019 | a success where a patrol member was alerted before M-A | no `SHADOW` |
-| RS-020 | a success at 74 of 150 Integrity / at 75 | no `SURGICAL` / `SURGICAL` |
+| RS-020 | a success with 76 cumulative damage taken / with 75 | no `SURGICAL` / `SURGICAL` (`D-127`) |
 | RS-021 | a failed run that would otherwise qualify | no medals |
 | RS-022 | a replay of a medal run | the same medals |
 | RS-023 | a second run today earns `GHOST` again | `GHOST` shown, not marked `NEW` |

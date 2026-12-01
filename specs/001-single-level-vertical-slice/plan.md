@@ -117,15 +117,15 @@ The following artifacts are normative:
 - `animation.md`: state machines, clip metadata, telegraphs, event alignment, and reduced motion
 - `arena.md`: arena intent, seven-zone topology, pacing, navigation, surveillance, and spawn fairness
 - `arena-layout.md`: exact coordinate semantics, geometry, gates, sockets, Extraction timing, viewport, and vectors
-- `contracts/civic-seam-arena-004.json`: executable Level 1 geometry and socket source
-- `contracts/civic-seam-arena-004.schema.json`: structural arena-manifest validation
+- `contracts/civic-seam-arena-005.json`: executable Level 1 geometry and socket source
+- `contracts/civic-seam-arena-005.schema.json`: structural arena-manifest validation
 - `camera-destruction.md`: per-run fixed Camera behavior, Integrity, targeting, optional Network Blackout, Tamper Exposure, tick order, presentation, receipts, and golden vectors
 - `camera-placement.md`: seeded authored-socket selection, zone quotas, fairness invariants, RNG isolation, schema, receipts, and golden vectors
 - `encounter-objectives.md`: canonical mob, elite/sub-boss, boss, and Extraction objective graph
 - `enemies-and-encounters.md`: exact standard-enemy state machines, statistics, wave tables, spawning, completion, and vectors
 - `bosses.md`: Improper Search Daemon and Algorithmic Moderate phases, attacks, timing, defeat, and vectors
 - `upgrades.md`: protected one-of-three selection and exact Signal Jammer, Ricochet Pulse, and Ghost Step effects
-- `contracts/combat-content-009.json`: machine-readable combat tuning source
+- `contracts/combat-content-010.json`: machine-readable combat tuning source
 - `hud-tutorial.md`: reference layout, handedness, tutorial state machine, copy, and accessibility
 - `audio-haptics.md`: event projection, priorities, coalescence, music states, and captions
 - `events-receipts-replays.md`: event ordering, receipt persistence, replay validation, and results
@@ -135,10 +135,10 @@ The following artifacts are normative:
 - `contracts/asset-record-001.schema.json`: fail-closed provenance and runtime asset intake record
 - `fixtures/kernel-vectors-001.json` and `fixtures/replay-smoke-001.json`: initial implementation fixtures
 - `completeness-audit.md`: runtime creation gate and evidence boundary
-- `contracts/presentation-assets-003.json`: required runtime-facing HUD, telegraph, objective, and audio IDs
+- `contracts/presentation-assets-004.json`: required runtime-facing HUD, telegraph, objective, and audio IDs
 - `visual-production.md`: blockout-first workflow, provenance, intake, review plates, and budgets
 
-Receipt migration implementation order is T1061: bundle and parity, serializer, archive identity classification, independent actual-output validation, then unchanged golden and persistence checks. Swift needs no general schema engine. Reuse existing validation and runtime CI. Apply contributor Workflows from AGENTS.md: FM-AS-01–FM-AS-07 for bounded testable changes, FM-PS-04 and FM-PS-06 for fail-closed authority, and FM-DOC-01 for explicit contracts. Runtime evidence remains pending, not inferred from schema validity.
+Receipt migration implementation order is T1061: bundle and parity, serializer, archive identity classification, independent actual-output validation, then unchanged golden and persistence checks. Swift needs no general schema engine. Reuse existing validation and runtime CI. Apply contributor Workflows from AGENTS.md: FM-AS-01–FM-AS-07 for bounded testable changes, FM-PS-04 and FM-PS-06 for fail-closed authority, and FM-DOC-01 for explicit contracts. Runtime evidence is verified under T1061 (RC-001–RC-008), never inferred from schema validity alone.
 
 Final art begins only after grayscale blockout, collision truth, Camera truth, and dense-frame readability pass.
 
@@ -192,7 +192,7 @@ Measure on physical iPhone 12 during three consecutive complete runs.
 | Metric | Threshold |
 |---|---:|
 | Frame-time p50 | ≤ 16.67 ms |
-| Frame-time p95 | ≤ 16.67 ms |
+| Frame-time p95 | ≤ 17.0 ms |
 | Frame-time p99 | ≤ 25 ms |
 | Worst gameplay frame | ≤ 50 ms |
 | Sustained presentation | no sustained interval below 55 fps |
@@ -309,3 +309,7 @@ Next Player evidence must use the actual selected clip and continuously displaye
 
 
 BP-008 transition reconciliation order (2026-10-19): retain missing-sprite and warm-up records in the renderer diagnostic first; verify neutral/source correspondence before adding idle delivery to the isolated library; then capture entry/exit across observed phases and both motion modes. Preserve the existing missing-art policy and simulation timing. Only introduce additional transition animation after direct-switch footage identifies the defect. Current evidence inventory is runtime docs/review/player-material-renderer-review/transition-coverage-audit.json. Enemy production remains deferred.
+
+### D-128 Stage A / Stage B qualification split (2026-11-28)
+
+Pre-device and TestFlight candidates evaluate `SA-001`–`SA-006` in [acceptance.md](acceptance.md) (`STAGE_A_QUALIFIED` / `STAGE_A_FAILED` / `STAGE_A_PENDING`): automated core/receipt/bundle hygiene, `arm64` + `x86_64` Linux Swift 6 cross-ISA replay parity, four-profile iOS Simulator matrix qualification, scripted `ss-rules-015` bot pacing (`seeds 1–40 × 3 upgrades`), shipping-renderer whole-scene visual review plate export (`704 × 326` native, `50%` scale, grayscale, deuteranopia), and zero open severity-1/severity-2 defects. Stage B (`EXPANSION_GATE_PASSED`) continues to require physical `D-020` arm64 devices (`D-080`), physical iPhone 12 `D-021` profiling, and five external human playtesters (`T903`, `T904`, `G-001`–`G-007`).

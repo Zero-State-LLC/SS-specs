@@ -71,7 +71,7 @@ All target the Player, use circle collision, obey stable-ID ties, and stop actin
 - Throw cooldown: 180 ticks; first eligible 90 ticks after spawn.
 - Telegraph: 36 ticks and mark the sampled Player position.
 - Place one `receiptMine` at that position, clamped to the nearest valid point within 48 units.
-- Mine arms after 30 ticks, persists 240 ticks, radius 42, and deals 12 damage once on Player entry. Its presentation is the ring in `visual-assets.md` § Vendor mine (D-121). The numbers in this list are unchanged.
+- Mine arms after 30 ticks, persists 240 ticks, radius 42, and deals 12 damage once on Player entry. Its presentation is the ring in `visual-assets.md` § Vendor mine (D-121, D-122). The numbers in this list are unchanged.
 - Maximum two live mines per Vendor; creating a third retires its oldest.
 - Mines are hazards, not targetable entities, and never affect Cameras or enemies.
 
@@ -123,7 +123,7 @@ that moves. It is not an encounter. It has no trigger, no gate, no waves, no
 upgrade, and no completion, and it never blocks the route. It is optional: sneak
 past, ambush it, or be seen and fight.
 
-**Members and routes.** `civic-seam-arena-004` `patrols` lists each member's
+**Members and routes.** `civic-seam-arena-005` `patrols` lists each member's
 archetype and a closed loop of waypoints. Each member spawns **unaware** at its
 first waypoint during the first tick's spawn phase, and follows its loop in
 order, wrapping from last to first.
@@ -197,7 +197,7 @@ An aware standard enemy that steers toward the Player steers toward its **approa
    - then the earlier corner in the order above.
 4. **The Player's position again**, when no corner remains. This is the behaviour before D-114.
 
-The point is recomputed every tick from the current position, so an enemy works round a box corner by corner. There is no path search. Unaware enemies, patrol movement and the Improper Search Daemon are unchanged. The Captain uses its own path search (D-118, bosses.md § Captain path search). So are the Vendor's mine, which needs no line, and the Fog Cloud's pulse, which already needs one.
+The point is recomputed every tick from the current position, so an enemy works round a box corner by corner. There is no path search. Unaware enemies and patrol movement are unchanged. Both the Improper Search Daemon (`PURSUIT`, `D-127`) and the Captain (`D-118`) use the body-clear corner Dijkstra search (`bosses.md` § Captain path search). So are the Vendor's mine, which needs no line, and the Fog Cloud's pulse, which already needs one.
 
 **Clear line for attacks:**
 - A Correlator begins a charge telegraph only with a clear line.
@@ -289,6 +289,10 @@ The Player is told. The wave's HUD caption names the count and its cause
 - Camera state and Exposure persist between encounters.
 - Mob completion events occur exactly once: `MobEncounterCompleted(id,tick)`.
 - The Improper Search Daemon cannot activate before M-A, M-B, and M-C are complete.
+
+## Blackout-gated Extraction pursuit (`D-127`)
+
+While `extraction.armed == true` and the Player stands inside Phoenix Steps (`Z-07`) with `networkBlackout == false` (`< 8/8` Cameras destroyed), each tick on which `extraction.remaining` reaches `299, 239, 179,` or `119` spawns at most one aware `autonomousInformant` (`encounterId: "extraction"`) from `extractionPressureSockets` (`xp-01..04`) using `SpawnFairness`, capped at `4` total Extraction pursuit spawns across the run so leaving and re-entering never farms additional enemies. When `networkBlackout == true` (`8/8` Cameras destroyed), Extraction spawns zero pursuers.
 
 ## Golden vectors
 
