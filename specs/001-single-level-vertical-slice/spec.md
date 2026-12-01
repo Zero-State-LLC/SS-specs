@@ -1,5 +1,7 @@
 # Feature Specification: The Civic Seam
 
+D-134: [Readability and canonical export reconciliation](readability-reconciliation.md) defines the accepted mine-warning containment correction and bounded readability/qualification work. Contributor Workflows remain in [AGENTS.md](../../AGENTS.md), not product behavior.
+
 Status: BASELINE
 Feature ID: SS-001
 Ruleset version: `ss-rules-015`

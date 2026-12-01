@@ -271,13 +271,18 @@ class SpecConsistencyTests(unittest.TestCase):
         fidelity = benchmark.split("## BP-012", 1)[1].split("\n## ", 1)[0]
         self.assertIn("necessary but not sufficient for production admission", fidelity)
         self.assertIn("precede detailed expansion of rejected samples", fidelity)
-        plan = (SPEC / "plan.md").read_text().split(
-            "## Current execution order: 2026-11-16", 1)[1].split("\n### ", 1)[0]
+        plan_text = (SPEC / "plan.md").read_text()
+        d134_plan = plan_text.split(
+            "## D-134 execution order: 2026-11-30", 1)[1].split("\n## ", 1)[0]
+        self.assertIn("readability-reconciliation.md", d134_plan)
+        self.assertIn("existing visual/device/merge gates", d134_plan)
+        plan = plan_text.split(
+            "## Historical execution order: 2026-11-16", 1)[1].split("\n### ", 1)[0]
         self.assertIn("Shared integration is reviewed throughout", plan)
         self.assertIn("D-105", plan)
         self.assertNotIn("then environment, followed by shared integration", plan)
         tasks = (SPEC / "tasks.md").read_text()
-        for task in range(1042, 1047):
+        for task in (*range(1042, 1047), *range(1062, 1067)):
             self.assertRegex(tasks, rf"(?m)^- \[ \] T{task}\b")
 
     def test_task_summary_matches_canonical_checkboxes(self):

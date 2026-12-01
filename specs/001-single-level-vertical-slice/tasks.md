@@ -1,6 +1,16 @@
 # Implementation Tasks
 
-## Current handoff, 2026-11-16
+## Current handoff, 2026-11-30: D-134
+
+- [ ] T1062 Publish accepted D-134 authority consistently across intent, warning contract, plan and acceptance; then adopt its exact commit in the dependent runtime. SS-specs#121, parent#120.
+- [ ] T1063 Verify and repair mine-warning center containment at inside/boundary/outside positions and the former expanded annulus, preserving actual damage and golden replay identities. SS-runtime#294; blocked by published T1062 authority.
+- [ ] T1064 Pin and check a canonical export environment candidate with exact source/dependency/output provenance and repeated real exports. Preserve existing hash mismatches and leave qualification open if approved outputs cannot be reproduced. SS-runtime#295; blocked by T1062.
+- [ ] T1065 Repair bounded HUD/caption readability with both-handed/scaled geometry checks and exact-source native comparisons. Do not change art, collision or combat. SS-runtime#296; blocked by T1062.
+- [ ] T1066 Deliver authored-scale prop/Player in-scene comparisons, explicitly retaining unknown Meshy roots and no production scale change. SS-runtime#297; blocked by T1062, independent of T1065.
+
+Existing completed task history is unchanged. These slices use existing T1058/BP-007/BP-009 seams and do not close owner/device/merge gates by implementation alone.
+
+## Historical handoff, 2026-11-16
 
 T1042–T1046 trace to the approved [D-104 whole-scene clarification](decisions.md#d-104-clarification-whole-scene-benchmark-2026-11-16) and [whole-scene review contract](benchmark-production.md#whole-scene-review-contract). T1042 covers integrated scene comparisons, T1043 Camera fidelity/playback, T1044 admission, T1045 Player source/playback, and T1046 remaining shared-world/QA evidence. Keep all existing task completion states unchanged. Spec clarification completion is not implementation or visual acceptance. D-105 still permits diagnostic device checks before art acceptance.
 
@@ -234,7 +244,7 @@ T301 and T700 were implemented but uncited until SS-runtime #83 (merged 2026-09-
 
 The checkbox rows in this file are the canonical task-status source; docs/kanban.md is a planning mirror, not an independent closure ledger. T807 remains checked on the recorded SS-runtime #32 evidence for bundle exclusions. That historical check does not approve the current D-104 production revision or close its open tasks. No new acceptance is inferred from the mirror.
 
-The 28 unchecked tasks across this file are **not agent-closable** without external evidence or an owner decision. None may close on the strength of a harness alone. They group into six kinds, each with its required owner or input (each task appears once; the table below gives detailed blockers):
+The 33 unchecked tasks across this file are **not agent-closable** without external evidence or an owner decision. None may close on the strength of a harness alone. They group into seven kinds, each with its required owner or input (each task appears once; the table below gives detailed blockers):
 
 - **Device (iPhone 12 performance floor / supported matrix)** — T406, T606, T901, T905, T1050.
 - **Human judgment / decision** — T306, T506, T802, T804, T806, T902, T907, T908 (the expansion gate and any D-register decision require the owner specialist, Danny).
@@ -242,6 +252,7 @@ The 28 unchecked tasks across this file are **not agent-closable** without exter
 - **Legacy archaeology** — T101, T105.
 - **Developer (defect closure)** — T906.
 - **Human pacing / playtests** — T305, T903, T904.
+- **D-134 readability and export reconciliation** — T1062, T1063, T1064, T1065, T1066 (independent review, owner visual decisions, and canonical export provenance).
 
 A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship the peak-density profiler, replay matrix, playtest loader, gate registry, defect registry, release-evidence store, and expansion-gate report; each stays a collector until it has captured a real device run, a named participant, or a recorded decision. The pending decisions **D-020** (which physical devices are approved equivalents for the four device classes) and **D-021** (the exact measured ceilings) remain `DECISION_PENDING` and MUST NOT be replaced with invented answers; they block the device-class tasks until the owner records them.
 
@@ -249,6 +260,11 @@ A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship th
 
 | Task | Status | Blocker | Required owner / input | Evidence required |
 |---|---|---|---|---|
+| T1062 | IN_PROGRESS | Publication and independent review | Owner intent accepted November30; specification reviewer | Consistent accepted artifacts, validator pass and exact published pin |
+| T1063 | BLOCKED | Published T1062 authority | Runtime implementer and independent reviewer | Warning/damage boundary tests, unchanged golden replays and parity |
+| T1064 | BLOCKED | Published T1062 authority and reproducible environment | Export implementer; canonical provenance if unavailable | Exact pinned environment, repeated matching approved exports or retained mismatch report |
+| T1065 | BLOCKED | Published T1062 authority | Runtime implementer and visual reviewer | Native HUD geometry and before/after legal captures, unchanged authority/art |
+| T1066 | BLOCKED | Published T1062 authority | Capture implementer; owner for any later proportion change | Source-attributed current-scale in-scene comparison and explicit unknown roots |
 | T101 | NOT_RUN | Legacy test suite and build environment at the frozen SHA `3b20d88` are NOT_COMPUTABLE; deterministic-kernel tests are unrecovered | Developer with legacy-repo access performs the recovery; owner specialist approves | A recovered, runnable deterministic-kernel test suite with recorded results at the frozen SHA |
 | T105 | STANDING_GATE | Legacy migration is not complete; the gate is active until every copied source is approved | Every copied source carries an approved record before migration closes (owner specialist Danny) | An approved record per copied source (asset-record / admission decision) plus a migration-close note |
 | T305 | PARTIAL | Scripted probes only ([`docs/review/T305`](../../docs/review/T305/README.md), SS-runtime `06561a9`): 240 headless bot runs, seeds 1–20. Completed runs last 3:02–6:40 (median 3:43 for the 7 legal `competent` successes) against the then-current 8–12-minute target (superseded by D-079). No person has played a probe, so first-run learning time and competent human pace are unmeasured; the `T303-T404` range citation is not accepted | Designer / player runs the probes on a device (owner specialist Danny) | Recorded human pacing probes compared against the current `E-011` 5–8-minute target (D-079, later pacing refinements D-090/D-093/D-101) |
@@ -274,7 +290,7 @@ A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship th
 | T1042 | PARTIAL | Shared composition/projection/geometry fixtures and south source evidence exist; controlled four-facing master and full HUD/encounter acceptance remain incomplete | Artist and runtime renderer | Four-facing source, native-scale 704×326 scene with HUD and encounter, grayscale/50% views, and authoritative anchor/footprint review plate |
 | T1043 | PARTIAL | Complete municipal candidate clips and state playback tests exist; production admission, full visual matrix and Captain identity remain open | Artist and runtime renderer | Complete-device frames, metadata, provenance, state playback and single-device renderer verification |
 | T1044 | NOT_RUN | Production frames are not accepted, so clip/catalog/manifest migration cannot be finalized | Spec and asset intake owner after accepted delivery | Validated frame IDs, metadata, hashes, parity and bundle exclusion receipt |
-| T1045 | PARTIAL | Bounded south cycle and matching held neutral are integrated in test fixtures; all-phase direct-stop and two-phase proposed settle have native evidence. Visual contact/timing acceptance, other facings and complete state coverage remain open | Artist and animation reviewer | Four-facing 16-frame locomotion proof where applicable plus all required action clips and timed playback review |
+| T1045 | PARTIAL | Bounded south cycle and matching held neutral are integrated in test fixtures; all-phase direct-stop and two-phase proposed settle have native evidence. Visual contact/timing acceptance, other facings and complete state coverage remain open | Artist and animation reviewer | Four-facing 16-frame Player locomotion (`player_move`) and 8–12-frame enemy locomotion (per D-137) plus all required action clips and timed playback review |
 | T1046 | PARTIAL | Family-level inventory found defects; per-ID disposition and in-scene base/footprint proof remain | Environment artist and runtime reviewer | 46-item disposition, repaired sources, native-scale traversal and collision review plates |
 | T1050 | PARTIAL | Runtime implementation shipped (SS-runtime #142, RS-025–RS-032 automated coverage); the iOS interruption sequence still needs a physical device | Device operator | One device session: call or Control Center mid-run, background/foreground, audio interruption |
 
@@ -309,7 +325,7 @@ See [combat-causality.md](combat-causality.md) for collision, damage evidence, w
 - [ ] T1042 Validate a four-facing hooded-player model and one representative player/building/camera/prop/ground scene in the actual 704×326 game view with HUD and encounter sample, including collision/base overlay, native/50% scale and no-color views. Compare costume and projection candidates against the selected image using the [design-choice research](../../docs/review/phase4/design-choice-research.md). The generated concept is direction evidence only.
 - [ ] T1043 Produce registered municipal complete-device clips with persistent Integrity states, reduced presentation, exact mount and provenance. Reconcile Captain emitter appearance and asset IDs. Camera renderer integration belongs to the next implementation phase.
 - [ ] T1044 Revise affected clip metadata, frame IDs, presentation manifest and asset catalog when accepted production assets are ready; validate source/delivery hashes and bundle exclusions.
-- [ ] T1045 Complete actor state/facing coverage with controlled 16-frame locomotion where applicable; run timing, identity, anchor and gameplay-scale review before production admission. Diagnostic device checks remain permitted under D-105 before art acceptance.
+- [ ] T1045 Complete actor state/facing coverage with controlled 16-frame Player locomotion (`player_move`) and 8–12-frame enemy locomotion (per D-137); run timing, identity, anchor and gameplay-scale review before production admission. Diagnostic device checks remain permitted under D-105 before art acceptance.
 - [ ] T1046 Audit each of the 46 environment PNGs for retain/repair/replace/exclude and validate visible base against collision geometry in the shared scene.
 - [ ] T1050 Interruptions (D-106, [run-shell.md § 13](run-shell.md)): pause a run that leaves the foreground, stop and restore audio around audio-session interruptions, and seed Reduced Motion from iOS on first launch. Cover RS-025–RS-032; presentation only, no ruleset or replay change. Device confirmation of the iOS interruption sequence remains a physical-device check.
 - [x] T1051 Court rehearsal (D-107, [run-shell.md § 14](run-shell.md)): snapshot authoritative state at `bossActivated`, offer Rehearse Court after a Court death, run the rehearsal outside the Daily Run's record. Cover RS-033–RS-040; no ruleset or replay change.
