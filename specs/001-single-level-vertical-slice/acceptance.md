@@ -1,5 +1,9 @@
 # Acceptance and Expansion Gates
 
+## D-134 evidence clarification
+
+[Readability reconciliation](readability-reconciliation.md) adds verification cases to existing T1058/BP-007/BP-009 scope, not new registry gates. Require mine warning boundary/annulus tests plus unchanged actual damage and replay checks; native HUD geometry and before/after captures across supported layouts; source-attributed, authored-scale prop comparisons; and fully pinned canonical export identity with repeated byte-identical approved outputs. Missing provenance or any expected-hash mismatch leaves canonical reproduction unqualified. Other platforms are separately reported, never treated as canonical passes. No synthetic test, decoded image or environment pin substitutes for native visual, physical-device or human acceptance. Existing Player approval remains intact; new visual changes require their own review.
+
 Status: BASELINE  
 Feature: SS-001
 
@@ -93,7 +97,7 @@ Run three consecutive complete runs on a physical iPhone 12 or approved no-bette
 - [ ] D-020 Impact/destruction VFX remain bounded and reduced presentation preserves all state information.
 - [ ] D-021 No Camera idle, hit, or ambient animation translates or rotates its authoritative housing or field.
 - [ ] D-022 The user-selected street-corner look and intermediate elevated view resolve to one consistent projection across Player, Camera, representative solid, upright prop and ground at native and 50% gameplay scale. Four player facings show distinct body orientation with visible upper surfaces; east/west do not become eye-level profiles.
-- [ ] D-023 Applicable locomotion clips have 16 distinct chronological frames per authored facing, with stable ground contact, coherent equipment/anatomy, clean loop seam and unchanged authoritative timing. Stationary and attack-only states follow their actual clip contracts.
+- [ ] D-023 Applicable locomotion clips have 16 distinct chronological frames per authored facing for the Player (`player_move`) and 8–12 distinct frames per authored facing for enemies (8 frames shipped in `clip-metadata-002` per D-131/D-132/D-137), with stable ground contact, coherent equipment/anatomy, clean loop seam and unchanged authoritative timing. Stationary and attack-only states follow their actual clip contracts.
 - [ ] D-024 Every standard Camera displays exactly one complete municipal device frame at a stable mount. Seeded logical `housingFamily` identity, placement/fairness results and replay digest remain unchanged. Captain emitters are visibly boss-owned and never imply standard three-hit Integrity.
 
 ## Gate E — Arena design and fairness
