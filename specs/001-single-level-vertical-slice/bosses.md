@@ -75,7 +75,7 @@ Orbit modifies normalized pursuit by adding the perpendicular direction × orbit
 
 The search runs every tick from the current position. The corner graph depends only on the radius, the arena bounds and the live solids, so a runtime may memoise it. Telegraphs, attacks, phases, speed and damage are unchanged. Standard enemies keep § Corner pursuit (D-114), and the Improper Search Daemon (`radius = 26`) shares this body-clear corner Dijkstra search during `PURSUIT` (`D-127`).
 
-**Authority Court rear lock-in (`D-127`).** On `bossActivated`, both `gate-mc-forward` and `gate-elite-forward` close behind the Player (delaying closure of `gate-elite-forward` until the Player's circle clears `x > gate.maxX + player.radius` inside Authority Court `Z-06`), sealing the Court so the Captain fight stays contained within `Z-06`.
+**Authority Court rear lock-in (`D-127`).** On `bossActivated`, both `gate-mc-forward` and `gate-elite-forward` close behind the Player (delaying closure of `gate-elite-forward` until the Player's circle clears `x > gate.maxX + player.radius` inside Authority Court `Z-06`), sealing the direct rear gates during the Captain fight. *(D-137 v1 waiver: in frozen `civic-seam-arena-005`, a northern bypass route `(2048,640)→(2048,1100)→(1680,1100)→(1680,832)→(1792,832)` remains navigable around the closed gates; adding an authoritative barrier rect to close that route is explicitly deferred to post-slice `civic-seam-arena-006` / `ss-rules-016` to preserve frozen `ss-rules-015` replay digests.)*
 
 ### Attack vocabulary
 

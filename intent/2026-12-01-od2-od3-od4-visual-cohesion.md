@@ -5,9 +5,10 @@
 - `2026-12-01` (initial OD-1..OD-6 approval, session turn 2): *"All six owner decisions are approved subject to the conditions below... OD-1 through OD-6."*
 - `2026-12-01` (integrated whole-game cohesion continuation, session turn 4): *"All previously approved owner decisions remain in effect. The objective is to finish the actual game, not merely qualify individual assets... confirm that the character animations, environment, lighting, interface and combat effects look like parts of the same game."*
 - `2026-12-01 14:16 UTC` (ADVERSARY remediation approval): Owner replied `"yes"` to remediate all `SS-specs#123` and `SS-runtime#301` ADVERSARY review findings.
+- `2026-12-01 15:36–15:37 UTC` (Owner verbatim sign-off on `D-136` & `D-137` via structured Q1–Q9 review): Owner replied `"yes to all, fix now"` and `"yes to all"`, explicitly approving Pass 2.5 (1,124 actor frames) + integrated HUD restyle tied to `docs/review/pass25-integrated-visual-review-2026-12-01.md`, confirming the `2026-12-01 14:21 UTC` `#123 → #122` merge (`124e471`), accepting the `playerHit` dark arc backing stroke (`VFXRenderer.swift:441–448`) as arc styling, and adopting all `D-137` stack reconciliations and `ss-rules-015` / `civic-seam-arena-005` v1 freeze waivers.
 **Date:** 2026-12-01  
 **Status:** accepted  
-**Next stage:** `specs/001-single-level-vertical-slice/decisions.md#d-135` and `#d-136`
+**Next stage:** `specs/001-single-level-vertical-slice/decisions.md#d-135`, `#d-136`, and `#d-137`
 
 ## Problem
 

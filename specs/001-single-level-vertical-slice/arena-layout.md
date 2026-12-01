@@ -109,7 +109,7 @@ Phoenix Steps Extraction is the rectangle centered at (2048,192) with half-size 
 
 - Logical reference viewport: 844 × 390 points in landscape.
 - World camera baseline visible size: 704 × 326 world units at 19.5:9 aspect; under `.resizeFill` (`D-125`, `arena-presentation-001.json`), `cameraNode` scales so the horizontal viewport frames `704` world units edge-to-edge while vertical world height adapts cleanly to the device aspect ratio and a `512`-unit non-navigable exterior Civic Seam street skirt prevents void outside `0..2304 × 0..1536`.
-- Rule view box: 896 × 414 world units, centred like the camera. It is used by spawn fairness ("outside the current viewport") and by the T1 "Camera in view" tutorial trigger. It is deliberately unchanged by D-094 and D-125: the visible view always lies inside it, so spawns stay off screen and no rule moves.
+- Rule view box: 896 × 414 world units, centred like the camera. It is used by spawn fairness ("outside the current viewport") and by the T1 "Camera in view" tutorial trigger. It is deliberately unchanged by D-094, D-125, and D-137 so `ss-rules-015` and golden replay digests remain frozen. **D-137 v1 corner caveat:** Under the `+45°` / `0.5` Y-scale 2.5D projection, the diagonal corners of the `704 × 326` screen diamond extend slightly past the `±207` world-Y half-extent of the frozen `896 × 414` rule box; this v1 edge deviation is explicitly accepted under `D-137` to preserve frozen `ss-rules-015` replay identity, and any rule-box expansion is deferred to `ss-rules-016`.
 - Follow dead zone: 76 × 50 world units.
 - Maximum look-ahead: 76 units along movement heading.
 - Look-ahead smoothing is presentation-only.

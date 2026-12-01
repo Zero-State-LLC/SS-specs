@@ -292,7 +292,7 @@ The Player is told. The wave's HUD caption names the count and its cause
 
 ## Blackout-gated Extraction pursuit (`D-127`)
 
-While `extraction.armed == true` and the Player stands inside Phoenix Steps (`Z-07`) with `networkBlackout == false` (`< 8/8` Cameras destroyed), each tick on which `extraction.remaining` reaches `299, 239, 179,` or `119` spawns at most one aware `autonomousInformant` (`encounterId: "extraction"`) from `extractionPressureSockets` (`xp-01..04`) using `SpawnFairness`, capped at `4` total Extraction pursuit spawns across the run so leaving and re-entering never farms additional enemies. When `networkBlackout == true` (`8/8` Cameras destroyed), Extraction spawns zero pursuers.
+While `extraction.armed == true` and the Player stands inside Phoenix Steps (`Z-07`) with `networkBlackout == false` (`< 8/8` Cameras destroyed), each tick on which `extraction.remaining` reaches `299, 239, 179,` or `119` spawns at most one aware `autonomousInformant` (`encounterId: "extraction"`) from `extractionPressureSockets` (`xp-01..04`) using `SpawnFairness`, capped at `4` total Extraction pursuit spawns across the run so leaving and re-entering never farms additional enemies. When `networkBlackout == true` (`8/8` Cameras destroyed), Extraction spawns zero pursuers. *(D-137 v1 waiver: in frozen `civic-seam-arena-005`, `xp-01..04` lie inside the clamped `896 × 414` rule box when the Player holds `(2048, 192)`, so `SpawnFairness` rejects them; relocating those sockets outside the clamped viewport is explicitly deferred to post-slice `civic-seam-arena-006` / `ss-rules-016` to preserve frozen `ss-rules-015` replay digests.)*
 
 ## Golden vectors
 

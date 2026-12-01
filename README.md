@@ -135,4 +135,4 @@ D-104: [Shared top-down visual reference](specs/001-single-level-vertical-slice/
 
 [Controlled character source pilot](specs/001-single-level-vertical-slice/controlled-character-source.md) records the researched editable-source experiment and its visual acceptance limits.
 
-Project tracking: [benchmark kanban](docs/kanban.md) and [current evidence / next steps](docs/review/benchmark-status-2026-10-15.md).
+Project tracking: [benchmark kanban](docs/kanban.md), [current evidence / next steps](docs/review/benchmark-status-2026-10-15.md), and [Pass 2.5 & integrated whole-game visual review (2026-12-01)](docs/review/pass25-integrated-visual-review-2026-12-01.md).
