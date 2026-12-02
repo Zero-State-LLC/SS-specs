@@ -282,8 +282,13 @@ class SpecConsistencyTests(unittest.TestCase):
         self.assertIn("D-105", plan)
         self.assertNotIn("then environment, followed by shared integration", plan)
         tasks = (SPEC / "tasks.md").read_text()
-        for task in (*range(1042, 1047), *range(1062, 1067)):
+        for task in range(1042, 1047):
             self.assertRegex(tasks, rf"(?m)^- \[ \] T{task}\b")
+        for task in range(1062, 1067):
+            self.assertRegex(tasks, rf"(?m)^- \[x\] T{task}\b")
+        decisions = (SPEC / "decisions.md").read_text()
+        self.assertIn("### D-138:", decisions)
+        self.assertIn("ACCEPTED (D-138)", decisions)
 
     def test_task_summary_matches_canonical_checkboxes(self):
         tasks = (SPEC / "tasks.md").read_text()
