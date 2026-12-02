@@ -27,3 +27,22 @@ The canonical catalog records the corrected PNG SHA-256 values before runtime ad
 - Physical iPhone D-020/D-021 60 FPS evidence remains BLOCKED. No collision, speed, event timing, digest or `ss-rules-015` change is authorized or included.
 
 After runtime synchronization, retain the spec-first pin/parity checks and exact-head macOS scene capture before reviewing the corrected placement in the full scene. Do not close #280 merely because these two props are fixed.
+
+## Resolution Addendum — 2026-12-01 (D-135 / D-138)
+
+All **10 upright street props** (all 6 Meshy 7 `.glb` hero props + all 4 procedural Blender props) have now been measured directly from 3D Blender `4.2.5 LTS` (`27be13ad2d5a`) vertex geometry via `art/environment/check_prop_registration.py` (never inferred from sprite alpha bounds) on `SS-runtime#301@cd168b68` (`5/5` CI GREEN, run `46812456581`):
+
+| Prop | Source | 3D Ground Root `(x, y, z)` | Projected `rootXY` | `orthoScale` | Pure Translation to `(0.5, 0.125)` Safe? | Disposition (`D-138`) |
+|---|---|---:|---:|---:|---|---|
+| `env_prop_trolley_pole` | Procedural | `(0.0, 0.0, 0.0)` | `(0.50000, 0.12500)` | `4.833795` | YES | Contract-registered `(0.5, 0.125)` |
+| `env_prop_seismic_brace` | Procedural | `(0.0, 0.0, 0.0)` | `(0.50000, 0.12500)` | `3.362614` | YES | Contract-registered `(0.5, 0.125)` |
+| `env_prop_bike_rack` | Procedural | `(0.0, 0.0, 0.0)` | `(0.50000, 0.35769)` | `2.570393` | NO (`-34.12px` bottom clip) | 100% authored scale accepted (`9/9` visual QA PASS); clip-guarded |
+| `env_prop_barricade` | Procedural | `(0.0, 0.0, 0.0)` | `(0.49445, 0.30058)` | `4.130034` | NO (`-23.15px` bottom clip) | Omitted from upright props (`omittedDecorationIds`); clip-guarded |
+| `env_prop_street_tree` | Meshy 7 GLB | `(0.0116, 0.0304, -0.9528)` | `(0.50112, 0.20919)` | `2.203244` | NO (`-14.95px` bottom clip) | 3D-measured; 100% authored scale accepted (`PASS`) |
+| `env_prop_hydrant_meters` | Meshy 7 GLB | `(-0.4595, 0.3265, -0.9520)` | `(0.23160, 0.09769)` | `1.951836` | NO (`-51.15px` right clip) | 3D-measured; 100% authored scale accepted (`PASS`) |
+| `env_prop_newsbox` | Meshy 7 GLB | `(-0.0008, -0.0131, -0.9519)` | `(0.50886, 0.14794)` | `2.078566` | YES (`+0.42pt, +1.47pt`) | 3D-measured; bytes frozen per `D-135`/`D-138` (`PASS`) |
+| `env_prop_bus_shelter` | Meshy 7 GLB | `(0.0099, 0.1565, -0.7742)` | `(0.48246, 0.23147)` | `3.657366` | NO (`-19.77px` bottom clip) | 3D-measured; 100% authored scale accepted (`PASS`) |
+| `env_prop_parklet` | Meshy 7 GLB | `(0.0627, -0.1233, -0.3504)` | `(0.52998, 0.34724)` | `3.632666` | NO (`-64.22px` bottom clip) | 3D-measured; 100% authored scale accepted (`PASS`) |
+| `env_prop_signal_mast` | Meshy 7 GLB | `(0.2090, 0.0613, -0.9520)` | `(0.68978, 0.13718)` | `2.222848` | NO (`-26.44px` left clip) | 3D-measured; 100% authored scale accepted (`PASS`) |
+
+Under **D-138**, owner accepted 100% authored scale across all 10 upright props (backed by `9/9 PASS` visual comparisons in `authored-prop-comparison/`), closing `SS-runtime#280`, `#297`, and `T1066`. `SS-runtime#278`, `#279`, and `#282` are also resolved and CI-tested on `#286`/`#301@cd168b68`. Physical `iPhone 12` `D-021` 60 FPS evidence remains honestly open pending Stage B hardware capture.

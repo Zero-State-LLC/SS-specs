@@ -1,6 +1,10 @@
 # Benchmark production and runtime reconciliation
 
-## Current handoff: 2026-11-16
+## Current handoff: 2026-12-01 (D-135 / D-136 / D-138 — `STAGE_A_QUALIFIED`)
+
+**ACCEPTED (`D-135`, `D-136`, `D-138`):** All 1,160 core Blender `4.2.5 LTS` / Meshy 7 shipping assets (`204` Player, `16` Camera, `520` standard enemies, `384` Elite/Boss, `36` environment) are catalog-hashed, atlas-verified, and independently reproduced (`36/36` byte-identical across 2 clean Linux x86_64 Blender `4.2.5 LTS` processes, `PINNED_CANDIDATE_REPRODUCES_APPROVED_OUTPUTS`). Independent concept-anchored visual QA of the shipping Release renderer (`SS-runtime#301@cd168b68`, `5/5` CI GREEN, run `46812456581`, `COMPARISON_EVIDENCE_VALID`) scored **`90/100 PASS`** (`0` shipping blockers, `9/9` authored-scale prop comparisons PASS) against [street-corner-approved-concept.png](../../docs/review/phase4/street-corner-approved-concept.png). Under [D-138](decisions.md), owner recorded `SA-005-owner` visual acceptance and `STAGE_A_QUALIFIED` while keeping Stage B physical `iPhone 12` (`D-021`) and external 5-participant playtest (`G-001`–`G-007`) gates strictly open. Historical 2026-11-16 and earlier handoffs below are retained verbatim as audit trail.
+
+## Historical handoff: 2026-11-16
 
 **OBSERVED:** owner selected the BP-001 midpoint visual basis at 2026-11-16 01:39:04 UTC: “midpoint is good. continue”. See the dated [D-108 clarification](decisions.md#d-108-clarification-bp-001-midpoint-selected-2026-11-16). Runtime `c1f9fb5106759ec19da9d8d82fc542de9846b394` holds `docs/review/bp001-reference-trial-20261116/index.html` (72-plate ground-fit trial) and `docs/review/bp001-decision-20261116/index.html`, including native/half/grayscale quiet and legal-encounter evidence. The selected basis is +45-degree ground rotation then half-height scaling, upright sprites at projected roots, not a numerical source elevation or final zoom. The approved original concept benchmark is unchanged.
 

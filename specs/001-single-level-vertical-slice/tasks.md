@@ -1,12 +1,16 @@
 # Implementation Tasks
 
-## Current handoff, 2026-11-30: D-134
+## Current handoff, 2026-12-01: D-138 (`STAGE_A_QUALIFIED`)
 
-- [ ] T1062 Publish accepted D-134 authority consistently across intent, warning contract, plan and acceptance; then adopt its exact commit in the dependent runtime. SS-specs#121, parent#120.
-- [ ] T1063 Verify and repair mine-warning center containment at inside/boundary/outside positions and the former expanded annulus, preserving actual damage and golden replay identities. SS-runtime#294; blocked by published T1062 authority.
-- [ ] T1064 Pin and check a canonical export environment candidate with exact source/dependency/output provenance and repeated real exports. Preserve existing hash mismatches and leave qualification open if approved outputs cannot be reproduced. SS-runtime#295; blocked by T1062.
-- [ ] T1065 Repair bounded HUD/caption readability with both-handed/scaled geometry checks and exact-source native comparisons. Do not change art, collision or combat. SS-runtime#296; blocked by T1062.
-- [ ] T1066 Deliver authored-scale prop/Player in-scene comparisons, explicitly retaining unknown Meshy roots and no production scale change. SS-runtime#297; blocked by T1062, independent of T1065.
+Owner settled all remaining open release decisions (`D-138` in [decisions.md](decisions.md)): `T1062`–`T1066` are verified complete on `SS-specs/main@c5243d9b` and `SS-runtime#301@cd168b68` (`5/5` CI GREEN, run `46812456581`, `COMPARISON_EVIDENCE_VALID`, `36/36` two-process Blender `4.2.5 LTS` OD-4 qualification, `90/100 PASS` concept-anchored visual QA, `9/9` authored-scale prop comparisons PASS), `SA-005-owner` is recorded (`STAGE_A_QUALIFIED`), and `D-020` adopts the 4-class physical equivalency table. Protected-branch merges (`#265–#276`, `#301`), physical `iPhone 12` floor profiling (`D-021`, `T406`, `T606`, `T905`), `T105` ElevenLabs plan-date receipt ([t105-audio-provenance-ledger.md](../../docs/review/t105-audio-provenance-ledger.md)), and external 5-participant playtesting (`T305`, `T903`, `T904`, [stage-b-testflight-playtest-intake.md](../../docs/review/stage-b-testflight-playtest-intake.md)) remain open Stage B gates.
+
+## Historical handoff, 2026-11-30: D-134 (Completed under D-135 / D-138)
+
+- [x] T1062 Publish accepted D-134 authority consistently across intent, warning contract, plan and acceptance; then adopt its exact commit in the dependent runtime. SS-specs#121, parent#120 (landed on `SS-specs/main@c5243d9b`; adopted on `SS-runtime#301@cd168b68`).
+- [x] T1063 Verify and repair mine-warning center containment at inside/boundary/outside positions and the former expanded annulus, preserving actual damage and golden replay identities. SS-runtime#294 (verified on `#298`/`#301@cd168b68`, `5/5` CI GREEN, golden digest `2898e8d2...` unchanged).
+- [x] T1064 Pin and check a canonical export environment candidate with exact source/dependency/output provenance and repeated real exports. Preserve existing hash mismatches and leave qualification open if approved outputs cannot be reproduced. SS-runtime#295 (qualified under `D-135`/`D-138`: Linux x86_64 Blender `4.2.5 LTS`, `36/36` byte-identical across 2 clean processes, `PINNED_CANDIDATE_REPRODUCES_APPROVED_OUTPUTS`).
+- [x] T1065 Repair bounded HUD/caption readability with both-handed/scaled geometry checks and exact-source native comparisons. Do not change art, collision or combat. SS-runtime#296 (verified on `#298`/`#301@cd168b68`, `90/100 PASS` across native, 50%, grayscale, deuteranopia, and both SE handedness layouts).
+- [x] T1066 Deliver authored-scale prop/Player in-scene comparisons, explicitly retaining unknown Meshy roots and no production scale change. SS-runtime#297 (all 10 upright prop 3D roots measured directly in Blender `4.2.5 LTS` via `check_prop_registration.py`, `9/9` visual comparisons PASS, 100% authored scale accepted under `D-138`).
 
 Existing completed task history is unchanged. These slices use existing T1058/BP-007/BP-009 seams and do not close owner/device/merge gates by implementation alone.
 
@@ -244,7 +248,7 @@ T301 and T700 were implemented but uncited until SS-runtime #83 (merged 2026-09-
 
 The checkbox rows in this file are the canonical task-status source; docs/kanban.md is a planning mirror, not an independent closure ledger. T807 remains checked on the recorded SS-runtime #32 evidence for bundle exclusions. That historical check does not approve the current D-104 production revision or close its open tasks. No new acceptance is inferred from the mirror.
 
-The 33 unchecked tasks across this file are **not agent-closable** without external evidence or an owner decision. None may close on the strength of a harness alone. They group into seven kinds, each with its required owner or input (each task appears once; the table below gives detailed blockers):
+The 28 unchecked tasks across this file are **not agent-closable** without external evidence, protected-branch merge, or an owner/physical-device gate. None may close on the strength of a harness alone. They group into six kinds, each with its required owner or input (each task appears once; the table below gives detailed blockers):
 
 - **Device (iPhone 12 performance floor / supported matrix)** — T406, T606, T901, T905, T1050.
 - **Human judgment / decision** — T306, T506, T802, T804, T806, T902, T907, T908 (the expansion gate and any D-register decision require the owner specialist, Danny).
@@ -252,19 +256,13 @@ The 33 unchecked tasks across this file are **not agent-closable** without exter
 - **Legacy archaeology** — T101, T105.
 - **Developer (defect closure)** — T906.
 - **Human pacing / playtests** — T305, T903, T904.
-- **D-134 readability and export reconciliation** — T1062, T1063, T1064, T1065, T1066 (independent review, owner visual decisions, and canonical export provenance).
 
-A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship the peak-density profiler, replay matrix, playtest loader, gate registry, defect registry, release-evidence store, and expansion-gate report; each stays a collector until it has captured a real device run, a named participant, or a recorded decision. The pending decisions **D-020** (which physical devices are approved equivalents for the four device classes) and **D-021** (the exact measured ceilings) remain `DECISION_PENDING` and MUST NOT be replaced with invented answers; they block the device-class tasks until the owner records them.
+A harness is a collector of evidence, not evidence. SS-runtime #34–#41 ship the peak-density profiler, replay matrix, playtest loader, gate registry, defect registry, release-evidence store, and expansion-gate report; each stays a collector until it has captured a real device run, a named participant, or a recorded decision. Under **D-138**, **D-020** (the 4-class physical device equivalency table) is now `ACCEPTED`, while **D-021** (exact measured iPhone 12 floor ceilings) remains `DECISION_PENDING` and MUST NOT be replaced with invented answers; it continues to block the iPhone 12 floor tasks until measured on physical iPhone 12 hardware.
 
 **What counts as evidence:** a linked device capture or profile, a recorded playtest naming its participants, a recorded decision, a delivered asset carrying `asset-record-001` provenance, or a runtime PR that cites the task ID and links its verification. Until one of these exists and is linked, the task stays open.
 
 | Task | Status | Blocker | Required owner / input | Evidence required |
 |---|---|---|---|---|
-| T1062 | IN_PROGRESS | Publication and independent review | Owner intent accepted November30; specification reviewer | Consistent accepted artifacts, validator pass and exact published pin |
-| T1063 | BLOCKED | Published T1062 authority | Runtime implementer and independent reviewer | Warning/damage boundary tests, unchanged golden replays and parity |
-| T1064 | BLOCKED | Published T1062 authority and reproducible environment | Export implementer; canonical provenance if unavailable | Exact pinned environment, repeated matching approved exports or retained mismatch report |
-| T1065 | BLOCKED | Published T1062 authority | Runtime implementer and visual reviewer | Native HUD geometry and before/after legal captures, unchanged authority/art |
-| T1066 | BLOCKED | Published T1062 authority | Capture implementer; owner for any later proportion change | Source-attributed current-scale in-scene comparison and explicit unknown roots |
 | T101 | NOT_RUN | Legacy test suite and build environment at the frozen SHA `3b20d88` are NOT_COMPUTABLE; deterministic-kernel tests are unrecovered | Developer with legacy-repo access performs the recovery; owner specialist approves | A recovered, runnable deterministic-kernel test suite with recorded results at the frozen SHA |
 | T105 | STANDING_GATE | Legacy migration is not complete; the gate is active until every copied source is approved | Every copied source carries an approved record before migration closes (owner specialist Danny) | An approved record per copied source (asset-record / admission decision) plus a migration-close note |
 | T305 | PARTIAL | Scripted probes only ([`docs/review/T305`](../../docs/review/T305/README.md), SS-runtime `06561a9`): 240 headless bot runs, seeds 1–20. Completed runs last 3:02–6:40 (median 3:43 for the 7 legal `competent` successes) against the then-current 8–12-minute target (superseded by D-079). No person has played a probe, so first-run learning time and competent human pace are unmeasured; the `T303-T404` range citation is not accepted | Designer / player runs the probes on a device (owner specialist Danny) | Recorded human pacing probes compared against the current `E-011` 5–8-minute target (D-079, later pacing refinements D-090/D-093/D-101) |

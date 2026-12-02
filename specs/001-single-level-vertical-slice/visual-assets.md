@@ -300,7 +300,7 @@ Every asset family MUST pass:
 - dimension and color-space validation;
 - non-empty opaque-content validation;
 - alpha-edge inspection;
-- nearest-neighbor scale inspection;
+- linear-with-mipmaps and 50% gameplay-scale inspection (`visual-language-002` / D-124; supersedes D-016 nearest-neighbor);
 - contact-point stability;
 - silhouette test at 50% gameplay scale;
 - grayscale and color-vision simulation;
