@@ -7,7 +7,7 @@
 - **Stage A Status:** **`STAGE_A_QUALIFIED`** (`SA-001`–`SA-006` complete, `ownerVisualReviewApproved = true`, `T1062`–`T1066` closed; 28 open tasks remain in `tasks.md`, primarily Stage B physical hardware, human playtest, and `T105`/`T1042`–`T1046` closure).
 - **Local spec validation (2026-12-06):** `validate_specs.py` (35 JSON artifacts, 11 schemas, 35 contracts, 65 indexed files), `test_spec_consistency.py` (11/11), and `validate_clip_timing_migration.py` all PASS.
 - **Open gates to `EXPANSION_GATE_PASSED`:**
-  1. Owner listening sign-off & `.m4a` admission of procedural `player_dodge` / `extraction_tick` candidates (`SS-runtime/art/audio/candidates/`).
+  1. ~~Owner listening sign-off & `.m4a` admission of procedural `player_dodge` / `extraction_tick`~~ — **COMPLETE (2026-12-06):** lossless ALAC `.m4a` masters (`player_dodge.m4a`, `extraction_tick.m4a`) admitted as `originalAccepted` (`projectOriginal`), zero approximate audio cues remaining.
   2. Owner entry of ElevenLabs commercial tier and coverage dates in `docs/review/t105-audio-provenance-ledger.md` (`T105`).
   3. Physical device qualification per `docs/review/stage-b-testflight-playtest-intake.md` (immediate owner **iPhone 16** for Standard class + `T1050` + `arm64` parity; **iPhone 12 / 12 mini** for `D-021` 4 GB RAM performance floor).
   4. External ≥5-participant TestFlight playtest wave (`T305` / `T903` / `T904`, `G-001`–`G-007`) producing `playtest-evidence-001` JSON.

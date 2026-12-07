@@ -44,7 +44,6 @@
 | `exposure_state_up` | `sfx_suspicion_tier_up.m4a` | `2d46ca1776dd` | Admitted (`LC-010`) |
 | `extraction_armed` | `sfx_extraction_opened.m4a` | `c34afa630173` | Admitted (`LC-010`) |
 | `extraction_reset` | `sfx_los_angeles_private_network_persist.m4a` | `45ec46e41ee1` | Admitted (`LC-010` single SFX) |
-| **`extraction_tick`** | `sfx_interactable_activate.m4a` | `f2a11ac09639` | **Approximate substitution — scheduled for ~90 ms procedural DSP replacement in pre-TestFlight polish PR (`D-138`)** |
 | `music_boss` | `music_san_francisco_boss_loop.m4a` | `914470f84a0f` | Admitted (`LC-010`) |
 | `music_boss_publicSafety` | `music_atlanta_boss_phase_1_loop.m4a` | `b394e5058798` | Admitted (`LC-010`) |
 | `music_boss_civilLiberties` | `music_atlanta_boss_phase_2_loop.m4a` | `6c83a1f64970` | Admitted (`LC-010`) |
@@ -57,7 +56,6 @@
 | `network_blackout` | `sfx_build_synergy_changed.m4a` | `fbe38e284752` | Admitted (`LC-010`) |
 | `player_damage` | `sfx_player_damaged.m4a` | `7519c9f11714` | Admitted (`LC-010`) |
 | `player_death` | `sfx_player_defeated.m4a` | `fa349aa9178f` | Admitted (`LC-010`) |
-| **`player_dodge`** | `sfx_san_francisco_hidden_sensor_fog.m4a` | `d6e925e76822` | **Approximate substitution — scheduled for ~180 ms procedural DSP replacement in pre-TestFlight polish PR (`D-138`)** |
 | `run_success` | `sfx_extraction_completed.m4a` | `89f08682e582` | Admitted (`LC-010`) |
 | `upgrade_selected_*` (×3) | `sfx_upgrade_selected.m4a` | `65caef38aa65` | Admitted (`LC-010`) |
 | `weapon_civic_pulse` | `sfx_weapon_fire.m4a` | `5cf3464bc30c` | Admitted (`LC-010`) |
@@ -70,13 +68,15 @@
 | `boss_telegraph_narrowTailoring` | `mech_autocannon.m4a` | `202019147d9d` | `original://Hexwire/Sounds/sfx/mech_autocannon.mp3` |
 | `boss_telegraph_independentReview` | `agi_attack_burst.m4a` | `0fedc271d659` | `original://Hexwire/Sounds/sfx/agi_attack_burst.mp3` |
 
-### C. Project-Original `D-126` Cues (`originalAccepted` — No ElevenLabs Dependency)
+### C. Project-Original `D-126` & `D-138` Cues (`originalAccepted` — No ElevenLabs Dependency)
 
 | Asset ID | Delivered `.m4a` File | Catalog SHA-256 (prefix) |
 |---|---|---|
+| `extraction_tick` | `extraction_tick.m4a` | `066f2b1e172a` |
 | `music_observed` | `music_observed.m4a` | `65667569477c` |
 | `music_terminal_defeat` | `music_terminal_defeat.m4a` | `7cfff7a0eb1b` |
 | `music_terminal_victory` | `music_terminal_victory.m4a` | `099252e2d0e6` |
+| `player_dodge` | `player_dodge.m4a` | `9fd95a1f4c8e` |
 | `player_lethal_warning` | `player_lethal_warning.m4a` | `53b61836f10d` |
 
 ---
