@@ -1,6 +1,21 @@
 # Receipt repair and production continuation
 
-## Current work order, November17 2026 04:12UTC
+## Current `main` state — `D-138` Convergence & `STAGE_A_QUALIFIED` (December 6, 2026)
+
+`SS-specs/main` is at `27d12d9` (PR #125 + PR #126 merged December 1, 2026) and `SS-runtime/main` is at `4d1c45e` (PRs `#265 → #273 → #274 → #275 → #276 → #301 → #302` all merged December 1–2, 2026). All historical November 15–17 checkpoints below are superseded by Decision **D-138** (`specs/001-single-level-vertical-slice/decisions.md`).
+
+- **Stage A Status:** **`STAGE_A_QUALIFIED`** (`SA-001`–`SA-006` complete, `ownerVisualReviewApproved = true`, `T1062`–`T1066` closed; 28 open tasks remain in `tasks.md`, primarily Stage B physical hardware, human playtest, and `T105`/`T1042`–`T1046` closure).
+- **Local spec validation (2026-12-06):** `validate_specs.py` (35 JSON artifacts, 11 schemas, 35 contracts, 65 indexed files), `test_spec_consistency.py` (11/11), and `validate_clip_timing_migration.py` all PASS.
+- **Open gates to `EXPANSION_GATE_PASSED`:**
+  1. Owner listening sign-off & `.m4a` admission of procedural `player_dodge` / `extraction_tick` candidates (`SS-runtime/art/audio/candidates/`).
+  2. Owner entry of ElevenLabs commercial tier and coverage dates in `docs/review/t105-audio-provenance-ledger.md` (`T105`).
+  3. Physical device qualification per `docs/review/stage-b-testflight-playtest-intake.md` (immediate owner **iPhone 16** for Standard class + `T1050` + `arm64` parity; **iPhone 12 / 12 mini** for `D-021` 4 GB RAM performance floor).
+  4. External ≥5-participant TestFlight playtest wave (`T305` / `T903` / `T904`, `G-001`–`G-007`) producing `playtest-evidence-001` JSON.
+  5. Post-playtest `ss-rules-016` batch (`xp-01..04`, Court northern bypass barrier, 2.5D viewport/stick review, `PD-004`, `run-receipt-003`).
+
+---
+
+## Historical: Current work order, November17 2026 04:12UTC
 
 Owner requested docs/board/all-PR maintenance. `../kanban.md` now leads with the verified current checkpoint and Project27's14card readback. Runtime `docs/handoff/PR-RECONCILIATION-20261117.md` records all9open PRs and exact heads. Historical sections below retain evidence but no longer describe the latest state.
 
